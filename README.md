@@ -2,7 +2,7 @@ MyImagesFeeds
 =============
 This is my images Feed (BlackHole and OpenTSiamge) Python3
 
-For DM920, DM7080 and DM520
+For DM520, DM7080, DM920 and DreamTwo
 
 Download image links for BlackHole
 --------------------
