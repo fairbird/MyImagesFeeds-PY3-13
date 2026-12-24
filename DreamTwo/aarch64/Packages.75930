@@ -1,0 +1,3670 @@
+Package: 7zip-dbg
+Version: 26.06-r0
+Recommends: glibc-dbg, libgcc-dbg, libstdc++-dbg
+Section: devel
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 897c45d496a5beb7728f24c362bc9e8a
+SHA256sum: 69e539fff8a3a8c499df1893becfaad7c0427d5416a8ea9a45c3fada2fe70b0c
+Size: 21009400
+Filename: 7zip-dbg_26.06-r0_aarch64.ipk
+Source: 7zip_26.06.bb
+Description: 7-zip is a commandline utility handling 7z archives. - Debugging files
+OE: 7zip
+HomePage: http://www.7-zip.org/
+License: BSD-2-Clause AND BSD-3-Clause AND LGPL-2.1-or-later AND UnRAR AND LicenseRef-PD
+Priority: optional
+
+Package: 7zip-dev
+Version: 26.06-r0
+Provides: 7z, lib7z.so, lib7z.so()(64bit)
+Recommends: 7zip (= 26.06-r0), glibc-dev, libgcc-dev, libstdc++-dev
+Section: devel
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: b6335d779ff8ed03cd219ab56b0e27e3
+SHA256sum: f52c178ccc5747b8a54c5989f582ff01b313dac442bde3b786766a43bb063ea3
+Size: 304702
+Filename: 7zip-dev_26.06-r0_aarch64.ipk
+Source: 7zip_26.06.bb
+Description: 7-zip is a commandline utility handling 7z archives. - Development files
+OE: 7zip
+HomePage: http://www.7-zip.org/
+License: BSD-2-Clause AND BSD-3-Clause AND LGPL-2.1-or-later AND UnRAR AND LicenseRef-PD
+Priority: optional
+
+Package: 7zip-full
+Version: 26.06-r0
+Depends: libc6 (>= 2.44+git0+a19add984c), libgcc1 (>= 16.2.0), libstdc++6 (>= 16.2.0)
+Recommends: 7zip
+Section: base
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: a5f145d67993084f5dd4844e01486819
+SHA256sum: fc8197cdf0374489b1cb41dfccb631dab3aec0085b5d73d8aa8cd35f1e2228bd
+Size: 2346386
+Filename: 7zip-full_26.06-r0_aarch64.ipk
+Source: 7zip_26.06.bb
+Description: 7-zip is a commandline utility handling 7z archives.
+OE: 7zip
+HomePage: http://www.7-zip.org/
+License: BSD-2-Clause AND BSD-3-Clause AND LGPL-2.1-or-later AND UnRAR AND LicenseRef-PD
+Priority: optional
+
+Package: 7zip
+Version: 26.06-r0
+Depends: libc6 (>= 2.44+git0+a19add984c), libgcc1 (>= 16.2.0), libstdc++6 (>= 16.2.0)
+Provides: 7z, lib7z.so, lib7z.so()(64bit)
+Section: base
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 4de3b3938c49be02e765c974fe770f54
+SHA256sum: 54e5e9b44a0053d443d997d90247540e7b6f575aa3d7daf56aa642dc1869fa71
+Size: 946250
+Filename: 7zip_26.06-r0_aarch64.ipk
+Source: 7zip_26.06.bb
+Description: 7-zip is a commandline utility handling 7z archives.
+OE: 7zip
+HomePage: http://www.7-zip.org/
+License: BSD-2-Clause AND BSD-3-Clause AND LGPL-2.1-or-later AND UnRAR AND LicenseRef-PD
+Priority: optional
+
+Package: acl-dbg
+Version: 2.4.0-r0
+Recommends: glibc-dbg, libacl-dbg
+Section: devel
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 6b7878210089b13c13aab79462cf517b
+SHA256sum: 70d4bf657d36618e1f055ea92cea54a0912665dfb68e1ea8540f7609db06478d
+Size: 180538
+Filename: acl-dbg_2.4.0-r0_aarch64.ipk
+Source: acl_2.4.0.bb
+Description: Utilities for managing POSIX Access Control Lists - Debugging files
+OE: acl
+HomePage: http://savannah.nongnu.org/projects/acl/
+License: GPL-2.0-or-later AND LGPL-2.1-or-later
+Priority: optional
+
+Package: acl-dev
+Version: 2.4.0-r0
+Depends: libacl
+Recommends: acl (= 2.4.0-r0), attr-dev, glibc-dev, libacl-dev
+Section: devel
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 38c6519582a5645bad01880a2f054a7c
+SHA256sum: 664d108193906fdc627d3c4ccf3e8e1b8e7746428d3966327b887bbe9f1b985b
+Size: 3252
+Filename: acl-dev_2.4.0-r0_aarch64.ipk
+Source: acl_2.4.0.bb
+Description: Utilities for managing POSIX Access Control Lists - Development files
+OE: acl
+HomePage: http://savannah.nongnu.org/projects/acl/
+License: GPL-2.0-or-later AND LGPL-2.1-or-later
+Priority: optional
+
+Package: acl-doc
+Version: 2.4.0-r0
+Section: doc
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 59312942085b7db2147b6449d6ed6614
+SHA256sum: 9f62e44201a8fb6cf83c4303e0de4631e2c5de77e8ad5a5648a70d06586a6e54
+Size: 48820
+Filename: acl-doc_2.4.0-r0_aarch64.ipk
+Source: acl_2.4.0.bb
+Description: Utilities for managing POSIX Access Control Lists - Documentation files
+OE: acl
+HomePage: http://savannah.nongnu.org/projects/acl/
+License: GPL-2.0-or-later AND LGPL-2.1-or-later
+Priority: optional
+
+Package: acl-locale-de
+Version: 2.4.0-r0
+Provides: acl-locale, de-translation
+Recommends: virtual-locale-de
+Section: libs
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 4705f7d8de00f513d5b76b3a30859411
+SHA256sum: d208b6bb11bd45a1174f2b9ccf9d9736c4d6c425b4177ec056bed8d009f05928
+Size: 4224
+Filename: acl-locale-de_2.4.0-r0_aarch64.ipk
+Source: acl_2.4.0.bb
+Description: Utilities for managing POSIX Access Control Lists - de translations
+OE: acl
+HomePage: http://savannah.nongnu.org/projects/acl/
+License: GPL-2.0-or-later AND LGPL-2.1-or-later
+Priority: optional
+
+Package: acl-locale-en+boldquot
+Version: 2.4.0-r0
+Provides: acl-locale, en+boldquot-translation
+Recommends: virtual-locale-en+boldquot
+Section: libs
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 429a54e5e0d13a41f01ed08d1df5f124
+SHA256sum: 5bdaabba65d6a66ace6c05163ee7a8d49b6bbfb2f5e95f9e883fecf82ceeb21c
+Size: 3194
+Filename: acl-locale-en+boldquot_2.4.0-r0_aarch64.ipk
+Source: acl_2.4.0.bb
+Description: Utilities for managing POSIX Access Control Lists - en@boldquot translations
+OE: acl
+HomePage: http://savannah.nongnu.org/projects/acl/
+License: GPL-2.0-or-later AND LGPL-2.1-or-later
+Priority: optional
+
+Package: acl-locale-en+quot
+Version: 2.4.0-r0
+Provides: acl-locale, en+quot-translation
+Recommends: virtual-locale-en+quot
+Section: libs
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: ebab281c455c78df15700faaf358745b
+SHA256sum: a206f44c345e0bcb0ec910c3078d6208433c075ee00670eecd2cf849fde26427
+Size: 3192
+Filename: acl-locale-en+quot_2.4.0-r0_aarch64.ipk
+Source: acl_2.4.0.bb
+Description: Utilities for managing POSIX Access Control Lists - en@quot translations
+OE: acl
+HomePage: http://savannah.nongnu.org/projects/acl/
+License: GPL-2.0-or-later AND LGPL-2.1-or-later
+Priority: optional
+
+Package: acl-locale-es
+Version: 2.4.0-r0
+Provides: acl-locale, es-translation
+Recommends: virtual-locale-es
+Section: libs
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 6975494106e54b2f285d142fa1a28c60
+SHA256sum: e60b5c1accd4a36a5c02336fa9a5c4d929f0f8440caf0393ef5e157c541d0997
+Size: 3496
+Filename: acl-locale-es_2.4.0-r0_aarch64.ipk
+Source: acl_2.4.0.bb
+Description: Utilities for managing POSIX Access Control Lists - es translations
+OE: acl
+HomePage: http://savannah.nongnu.org/projects/acl/
+License: GPL-2.0-or-later AND LGPL-2.1-or-later
+Priority: optional
+
+Package: acl-locale-fr
+Version: 2.4.0-r0
+Provides: acl-locale, fr-translation
+Recommends: virtual-locale-fr
+Section: libs
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 811f28e41bf804190696bbffc3c68b3a
+SHA256sum: 19a3ed7c260d985e47d10c9805df755ec4e88a49b2cb495ddb2006c8dc07ba9c
+Size: 3716
+Filename: acl-locale-fr_2.4.0-r0_aarch64.ipk
+Source: acl_2.4.0.bb
+Description: Utilities for managing POSIX Access Control Lists - fr translations
+OE: acl
+HomePage: http://savannah.nongnu.org/projects/acl/
+License: GPL-2.0-or-later AND LGPL-2.1-or-later
+Priority: optional
+
+Package: acl-locale-gl
+Version: 2.4.0-r0
+Provides: acl-locale, gl-translation
+Recommends: virtual-locale-gl
+Section: libs
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: f18872f345fa6a05bd0a274e229b1329
+SHA256sum: 207309d9022826214d32d8b0c523ec3a941d231f3e937659a88505c1512000a4
+Size: 3514
+Filename: acl-locale-gl_2.4.0-r0_aarch64.ipk
+Source: acl_2.4.0.bb
+Description: Utilities for managing POSIX Access Control Lists - gl translations
+OE: acl
+HomePage: http://savannah.nongnu.org/projects/acl/
+License: GPL-2.0-or-later AND LGPL-2.1-or-later
+Priority: optional
+
+Package: acl-locale-ka
+Version: 2.4.0-r0
+Provides: acl-locale, ka-translation
+Recommends: virtual-locale-ka
+Section: libs
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: f231bf11d786e10a45cffe376bedbf87
+SHA256sum: 1887b4fa1bc85bbc955b3d79047734a5a063aeeee64ac8b30f23be1e7f95d6e0
+Size: 4148
+Filename: acl-locale-ka_2.4.0-r0_aarch64.ipk
+Source: acl_2.4.0.bb
+Description: Utilities for managing POSIX Access Control Lists - ka translations
+OE: acl
+HomePage: http://savannah.nongnu.org/projects/acl/
+License: GPL-2.0-or-later AND LGPL-2.1-or-later
+Priority: optional
+
+Package: acl-locale-pl
+Version: 2.4.0-r0
+Provides: acl-locale, pl-translation
+Recommends: virtual-locale-pl
+Section: libs
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 3f611407e4cfee3a905a9d3349f9f855
+SHA256sum: 7830e5352f6e722df95fe2989ec2084aadd2bb9ca6c281bd46908336bd507fb6
+Size: 3766
+Filename: acl-locale-pl_2.4.0-r0_aarch64.ipk
+Source: acl_2.4.0.bb
+Description: Utilities for managing POSIX Access Control Lists - pl translations
+OE: acl
+HomePage: http://savannah.nongnu.org/projects/acl/
+License: GPL-2.0-or-later AND LGPL-2.1-or-later
+Priority: optional
+
+Package: acl-locale-sv
+Version: 2.4.0-r0
+Provides: acl-locale, sv-translation
+Recommends: virtual-locale-sv
+Section: libs
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: b3c9d22499b8f4aacc5df951f1dbd3ac
+SHA256sum: 81f14c621d3162a752bfefccc34bd6c247199836caf3875eb96f237d930d92dd
+Size: 3418
+Filename: acl-locale-sv_2.4.0-r0_aarch64.ipk
+Source: acl_2.4.0.bb
+Description: Utilities for managing POSIX Access Control Lists - sv translations
+OE: acl
+HomePage: http://savannah.nongnu.org/projects/acl/
+License: GPL-2.0-or-later AND LGPL-2.1-or-later
+Priority: optional
+
+Package: acl
+Version: 2.4.0-r0
+Depends: libacl1 (>= 2.4.0), libc6 (>= 2.44+git0+a19add984c)
+Section: libs
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: d86861b58ddcb2246fdfa2904bad1889
+SHA256sum: 467493f7fadc5b3094ca04e4dfccb7a0b3201a1856bcba81524637e6e0b7815f
+Size: 30740
+Filename: acl_2.4.0-r0_aarch64.ipk
+Source: acl_2.4.0.bb
+Description: Utilities for managing POSIX Access Control Lists
+OE: acl
+HomePage: http://savannah.nongnu.org/projects/acl/
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: aio-grab-dbg
+Version: 1.0+git145+52d9ece0+52d9ecefa6-r0
+Recommends: glibc-dbg, libgomp-dbg, libjpeg-turbo-dbg, libpng-dbg
+Section: devel
+Architecture: aarch64
+Maintainer: PLi team
+MD5Sum: 044470ae29c6c6d37bfea91c6f1c2701
+SHA256sum: 413009086bfc5fc0a9938e2188aeef2c455b5a7d7efd272651cb38179903e703
+Size: 171128
+Filename: aio-grab-dbg_1.0+git145+52d9ece0+52d9ecefa6-r0_aarch64.ipk
+Source: aio-grab.bb
+Description: aio-grab version 1.0+git-r0 - Debugging files
+OE: aio-grab
+License: GPL-2.0-only
+Priority: optional
+
+Package: aio-grab-dev
+Version: 1.0+git145+52d9ece0+52d9ecefa6-r0
+Recommends: aio-grab (= 1.0+git145+52d9ece0+52d9ecefa6-r0), glibc-dev, jpeg-dev, libgomp-dev, libjpeg-turbo-dev, libpng-dev, zlib-dev
+Section: devel
+Architecture: aarch64
+Maintainer: PLi team
+MD5Sum: 78fe36ab572a71ea72e094d5d35011be
+SHA256sum: d82a0a8046343324cd8aad195e9159fb0c9c1dddfec259e6d52d53784558ac3a
+Size: 642
+Filename: aio-grab-dev_1.0+git145+52d9ece0+52d9ecefa6-r0_aarch64.ipk
+Source: aio-grab.bb
+Description: aio-grab version 1.0+git-r0 - Development files
+OE: aio-grab
+License: GPL-2.0-only
+Priority: optional
+
+Package: aio-grab
+Version: 1.0+git145+52d9ece0+52d9ecefa6-r0
+Depends: libc6 (>= 2.44+git0+a19add984c), libgomp1 (>= 16.2.0), libjpeg62 (>= 3.2.1), libpng16-16 (>= 1.6.59)
+Section: base
+Architecture: aarch64
+Maintainer: PLi team
+MD5Sum: 702af874f6dc2806c8a1979cf34c741b
+SHA256sum: ca7bd74fa4c55b54cbdf0a8ddad371a28e45908a96e76ca3a7a21c27180c17a0
+Size: 56676
+Filename: aio-grab_1.0+git145+52d9ece0+52d9ecefa6-r0_aarch64.ipk
+Source: aio-grab.bb
+Description: aio-grab version 1.0+git-r0
+OE: aio-grab
+License: GPL-2.0-only
+Priority: optional
+
+Package: alsa-conf
+Version: 1.2.16.1-r0
+Provides: alsa-conf-base
+Replaces: alsa-conf-base
+Conflicts: alsa-conf-base
+Section: libs/multimedia
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 0ef660e06cf4d7454afa1e45ad208e8a
+SHA256sum: f1846bfa23659ad226ac5ebefa8e9654c5349c357b5540b072a6888fda46fef7
+Size: 18188
+Filename: alsa-conf_1.2.16.1-r0_aarch64.ipk
+Source: alsa-lib_1.2.16.1.bb
+Description: ALSA sound library
+OE: alsa-lib
+HomePage: http://www.alsa-project.org
+License: GPL-2.0-or-later AND LGPL-2.1-only
+Priority: optional
+
+Package: alsa-plugins-dbg
+Version: 1.2.12-r0
+Recommends: alsa-lib-dbg, glibc-dbg, libsamplerate0-dbg, speexdsp-dbg
+Section: devel
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 680e4e447f871d2f8190fd14eb068792
+SHA256sum: 8f9409b5cce9c66c4bc5a47cae9ec517bffc604421b73a6b21da6cf3ea8aa8d0
+Size: 131672
+Filename: alsa-plugins-dbg_1.2.12-r0_aarch64.ipk
+Source: alsa-plugins_1.2.12.bb
+Description: ALSA Plugins - Debugging files
+OE: alsa-plugins
+HomePage: http://alsa-project.org
+License: GPL-2.0-or-later AND LGPL-2.1-only
+Priority: optional
+
+Package: alsa-plugins-dev
+Version: 1.2.12-r0
+Recommends: alsa-lib-dev, alsa-plugins (= 1.2.12-r0), glibc-dev, libasound-module-ctl-arcam-av-dev, libasound-module-ctl-oss-dev, libasound-module-pcm-oss-dev, libasound-module-pcm-speex-dev, libasound-module-pcm-upmix-dev, libasound-module-pcm-usb-stream-dev, libasound-module-pcm-vdownmix-dev, libasound-module-rate-samplerate-dev, libasound-module-rate-speexrate-dev, libsamplerate0-dev, speexdsp-dev
+Section: devel
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 2e1f59ce2ba51e124e0029852ebdb5e7
+SHA256sum: 3932e6dedbab6760a6cc69e9e40f151d162c59d3abfd3852a2651afc1b8add78
+Size: 854
+Filename: alsa-plugins-dev_1.2.12-r0_aarch64.ipk
+Source: alsa-plugins_1.2.12.bb
+Description: ALSA Plugins - Development files
+OE: alsa-plugins
+HomePage: http://alsa-project.org
+License: GPL-2.0-or-later AND LGPL-2.1-only
+Priority: optional
+
+Package: alsa-plugins
+Version: 1.2.12-r0
+Depends: libasound-module-ctl-arcam-av, libasound-module-ctl-oss, libasound-module-pcm-oss, libasound-module-pcm-speex, libasound-module-pcm-upmix, libasound-module-pcm-usb-stream, libasound-module-pcm-vdownmix, libasound-module-rate-samplerate, libasound-module-rate-speexrate
+Section: multimedia
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 4310e9f2d4d67f7374670ca7fe78cefe
+SHA256sum: e215220664f665489701df69bc2c5061c02fb0a14cbb3025fb682a1f22891763
+Size: 750
+Filename: alsa-plugins_1.2.12-r0_aarch64.ipk
+Source: alsa-plugins_1.2.12.bb
+Description: ALSA Plugins
+OE: alsa-plugins
+HomePage: http://alsa-project.org
+License: GPL-2.0-or-later AND LGPL-2.1-only
+Priority: optional
+
+Package: alsa-server
+Version: 1.2.16.1-r0
+Depends: libasound2 (>= 1.2.16.1), libc6 (>= 2.44+git0+a19add984c)
+Section: libs/multimedia
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 49425a5eb64dfb6f89a531305ccebac2
+SHA256sum: 114c58e60a13007e34d38e68977f509ed79991d8973ca1141e2b0ea8334fc507
+Size: 12270
+Filename: alsa-server_1.2.16.1-r0_aarch64.ipk
+Source: alsa-lib_1.2.16.1.bb
+Description: ALSA sound library
+OE: alsa-lib
+HomePage: http://www.alsa-project.org
+License: GPL-2.0-or-later AND LGPL-2.1-only
+Priority: optional
+
+Package: alsa-utils-aconnect
+Version: 1.2.16-r0
+Depends: libasound2 (>= 1.2.16.1), libc6 (>= 2.44+git0+a19add984c)
+Section: console/utils
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 746854de7502abcfdcd5075369069d3d
+SHA256sum: 2b465f5ba59880733e87dbd999ca27a0c9f007c160dfcb4b72173e4e45208c84
+Size: 7910
+Filename: alsa-utils-aconnect_1.2.16-r0_aarch64.ipk
+Source: alsa-utils_1.2.16.bb
+Description: ALSA sequencer connection manager
+OE: alsa-utils
+HomePage: http://www.alsa-project.org
+License: GPL-2.0-only
+Priority: optional
+
+Package: alsa-utils-alsa-info
+Version: 1.2.16-r0
+Depends: bash
+Section: console/utils
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 89d545e7fc6291e53c6aa6e6ae90860b
+SHA256sum: c59761427466a0a1a61d0dc0fbb3124ed81342723c6dfd54b8922d3156cd07fb
+Size: 9702
+Filename: alsa-utils-alsa-info_1.2.16-r0_aarch64.ipk
+Source: alsa-utils_1.2.16.bb
+Description: Gather information about ALSA subsystem
+OE: alsa-utils
+HomePage: http://www.alsa-project.org
+License: GPL-2.0-only
+Priority: optional
+
+Package: alsa-utils-alsaconf
+Version: 1.2.16-r0
+Depends: bash
+Section: console/utils
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 20331e92ed60db2925fce9725e72af49
+SHA256sum: 1e93a4ca4dad4fb87f558b6f4001c518e4783d447b34555e2a3880eec0c6ba34
+Size: 12024
+Filename: alsa-utils-alsaconf_1.2.16-r0_aarch64.ipk
+Source: alsa-utils_1.2.16.bb
+Description: ALSA driver configurator script
+OE: alsa-utils
+HomePage: http://www.alsa-project.org
+License: GPL-2.0-only
+Priority: optional
+
+Package: alsa-utils-alsactl
+Version: 1.2.16-r0
+Depends: libasound2 (>= 1.2.16.1), libc6 (>= 2.44+git0+a19add984c)
+Recommends: alsa-states
+Section: console/utils
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 9f6664e76734764565c57f5a1d203809
+SHA256sum: e74ce655e6c593da03c5ec5b6e23b794d6ee420c3a9d076554a8f9543c910a34
+Size: 74458
+Filename: alsa-utils-alsactl_1.2.16-r0_aarch64.ipk
+Source: alsa-utils_1.2.16.bb
+Description: Saves/restores ALSA-settings in /etc/asound.state
+OE: alsa-utils
+HomePage: http://www.alsa-project.org
+License: GPL-2.0-only
+Priority: optional
+
+Package: alsa-utils-alsaloop
+Version: 1.2.16-r0
+Depends: libasound2 (>= 1.2.16.1), libc6 (>= 2.44+git0+a19add984c), libsamplerate0 (>= 0.2.2)
+Section: console/utils
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 3f2605af2877cba4d8d7920a0c77a2e6
+SHA256sum: 178d15c49a16c293e231b0512665d3aa298cbeb9cf6f613311a205d939e64e71
+Size: 36996
+Filename: alsa-utils-alsaloop_1.2.16-r0_aarch64.ipk
+Source: alsa-utils_1.2.16.bb
+Description: ALSA PCM loopback utility
+OE: alsa-utils
+HomePage: http://www.alsa-project.org
+License: GPL-2.0-only
+Priority: optional
+
+Package: alsa-utils-alsamixer
+Version: 1.2.16-r0
+Depends: libasound2 (>= 1.2.16.1), libc6 (>= 2.44+git0+a19add984c), libformw5 (>= 6.6), libmenuw5 (>= 6.6), libncursesw5 (>= 6.6), libpanelw5 (>= 6.6), libtinfo5 (>= 6.6)
+Section: console/utils
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: a193b0844aa6974ff917019fb45df129
+SHA256sum: 0389d8443dc9981ae67765c01cb27dff7f7304b33aca5576a6fc774db68300f9
+Size: 43948
+Filename: alsa-utils-alsamixer_1.2.16-r0_aarch64.ipk
+Source: alsa-utils_1.2.16.bb
+Description: ncurses-based control for ALSA mixer and settings
+OE: alsa-utils
+HomePage: http://www.alsa-project.org
+License: GPL-2.0-only
+Priority: optional
+
+Package: alsa-utils-alsatplg
+Version: 1.2.16-r0
+Depends: libasound2 (>= 1.2.16.1), libatopology2 (>= 1.2.16.1), libc6 (>= 2.44+git0+a19add984c)
+Section: console/utils
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 08a01929945ebd401e00cd38611d90ab
+SHA256sum: 65a52563e27088fabe503185e970a966041fa420efd419cef64fb747151e2575
+Size: 66074
+Filename: alsa-utils-alsatplg_1.2.16-r0_aarch64.ipk
+Source: alsa-utils_1.2.16.bb
+Description: Converts topology text files into binary format for kernel
+OE: alsa-utils
+HomePage: http://www.alsa-project.org
+License: GPL-2.0-only
+Priority: optional
+
+Package: alsa-utils-alsaucm
+Version: 1.2.16-r0
+Depends: libasound2 (>= 1.2.16.1), libc6 (>= 2.44+git0+a19add984c)
+Section: console/utils
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 4a5a0e8eb58c99d996e205815520e83d
+SHA256sum: bce778364f561e3f9419d7726774e50e3ad28988e07ad01ef09fc7e293d16452
+Size: 12154
+Filename: alsa-utils-alsaucm_1.2.16-r0_aarch64.ipk
+Source: alsa-utils_1.2.16.bb
+Description: ALSA Use Case Manager
+OE: alsa-utils
+HomePage: http://www.alsa-project.org
+License: GPL-2.0-only
+Priority: optional
+
+Package: alsa-utils-amidi
+Version: 1.2.16-r0
+Depends: libasound2 (>= 1.2.16.1), libc6 (>= 2.44+git0+a19add984c)
+Provides: alsa-utils-aplaymidi, alsa-utils-aplaymidi2, alsa-utils-arecordmidi, alsa-utils-arecordmidi2
+Section: console/utils
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 69c1d2c5468c474b7be0f1c6c2e07ada
+SHA256sum: 7b8e6f0649462f9d15c56c2e7424808dd84a1c374d4ff73823bf71cd929dc74a
+Size: 33184
+Filename: alsa-utils-amidi_1.2.16-r0_aarch64.ipk
+Source: alsa-utils_1.2.16.bb
+Description: Miscellaneous MIDI utilities for ALSA
+OE: alsa-utils
+HomePage: http://www.alsa-project.org
+License: GPL-2.0-only
+Priority: optional
+
+Package: alsa-utils-amixer
+Version: 1.2.16-r0
+Depends: libasound2 (>= 1.2.16.1), libc6 (>= 2.44+git0+a19add984c)
+Section: console/utils
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 3b9b3faf0ec0abc81766c6fc6df05e19
+SHA256sum: 636e46f2cfff2ba7c444579ce6882b1659e87a681ff488152e4f5037df4bfe4d
+Size: 23976
+Filename: alsa-utils-amixer_1.2.16-r0_aarch64.ipk
+Source: alsa-utils_1.2.16.bb
+Description: Command-line control for ALSA mixer and settings
+OE: alsa-utils
+HomePage: http://www.alsa-project.org
+License: GPL-2.0-only
+Priority: optional
+
+Package: alsa-utils-aplay
+Version: 1.2.16-r0
+Depends: libasound2 (>= 1.2.16.1), libc6 (>= 2.44+git0+a19add984c)
+Provides: alsa-utils-arecord
+Section: console/utils
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: d762ea6f66980fb638cc32b58659a6f8
+SHA256sum: 45043dc847d931fac07fcc874efff34ee341007e5a2b994072f5a6e1856943e2
+Size: 38742
+Filename: alsa-utils-aplay_1.2.16-r0_aarch64.ipk
+Source: alsa-utils_1.2.16.bb
+Description: Play (and record) sound files using ALSA
+OE: alsa-utils
+HomePage: http://www.alsa-project.org
+License: GPL-2.0-only
+Priority: optional
+
+Package: alsa-utils-aseqdump
+Version: 1.2.16-r0
+Depends: libasound2 (>= 1.2.16.1), libc6 (>= 2.44+git0+a19add984c)
+Section: console/utils
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 70577c61b4c40406a97d18255e2dc863
+SHA256sum: 60a15033e7e58d1f4598d81cd2649ab86bab15f1601bc8102ae0e62b11df984a
+Size: 12076
+Filename: alsa-utils-aseqdump_1.2.16-r0_aarch64.ipk
+Source: alsa-utils_1.2.16.bb
+Description: Shows the events received at an ALSA sequencer port
+OE: alsa-utils
+HomePage: http://www.alsa-project.org
+License: GPL-2.0-only
+Priority: optional
+
+Package: alsa-utils-aseqnet
+Version: 1.2.16-r0
+Depends: libasound2 (>= 1.2.16.1), libc6 (>= 2.44+git0+a19add984c)
+Section: console/utils
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 6d51f6b75ee4cf800d791d01fd59c2ac
+SHA256sum: c0b131ec50f2187983b748ad3bb46da1b90bd278f83a41e67c5a84f3b8558ba3
+Size: 8534
+Filename: alsa-utils-aseqnet_1.2.16-r0_aarch64.ipk
+Source: alsa-utils_1.2.16.bb
+Description: Network client/server for ALSA sequencer
+OE: alsa-utils
+HomePage: http://www.alsa-project.org
+License: GPL-2.0-only
+Priority: optional
+
+Package: alsa-utils-aseqsend
+Version: 1.2.16-r0
+Depends: libasound2 (>= 1.2.16.1), libc6 (>= 2.44+git0+a19add984c)
+Section: console/utils
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 51241133ec50a3e237352e264703ed4d
+SHA256sum: a0a183543ca113bed67713b197556c9e259d489dab35bca21b5d37743c8ad360
+Size: 7034
+Filename: alsa-utils-aseqsend_1.2.16-r0_aarch64.ipk
+Source: alsa-utils_1.2.16.bb
+Description: Send arbitrary messages to ALSA seqencer port
+OE: alsa-utils
+HomePage: http://www.alsa-project.org
+License: GPL-2.0-only
+Priority: optional
+
+Package: alsa-utils-axfer
+Version: 1.2.16-r0
+Depends: libasound2 (>= 1.2.16.1), libc6 (>= 2.44+git0+a19add984c)
+Section: console/utils
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 82d87e4fd3f356ae9e18be6ba691349c
+SHA256sum: 3e89f3fc13a65a4f62fa6558a74ddda9ba67035d4f876dd066c39b8bd01acb66
+Size: 38888
+Filename: alsa-utils-axfer_1.2.16-r0_aarch64.ipk
+Source: alsa-utils_1.2.16.bb
+Description: Transfer audio data frames
+OE: alsa-utils
+HomePage: http://www.alsa-project.org
+License: GPL-2.0-only
+Priority: optional
+
+Package: alsa-utils-dbg
+Version: 1.2.16-r0
+Recommends: alsa-lib-dbg, glibc-dbg, libatopology-dbg, libsamplerate0-dbg, ncurses-libformw-dbg, ncurses-libmenuw-dbg, ncurses-libncursesw-dbg, ncurses-libpanelw-dbg, ncurses-libtinfo-dbg
+Section: devel
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 862c8a2801fabfd1bcdc7654be0ec6ae
+SHA256sum: a619606dbc37e25c339a892d22bf3573ea92797cd9a794666fbad9b5f89f0cc1
+Size: 1327674
+Filename: alsa-utils-dbg_1.2.16-r0_aarch64.ipk
+Source: alsa-utils_1.2.16.bb
+Description: ALSA sound utilities - Debugging files
+OE: alsa-utils
+HomePage: http://www.alsa-project.org
+License: GPL-2.0-only
+Priority: optional
+
+Package: alsa-utils-dev
+Version: 1.2.16-r0
+Recommends: alsa-lib-dev, alsa-utils (= 1.2.16-r0), alsa-utils-aconnect-dev, alsa-utils-alsa-info-dev, alsa-utils-alsaconf-dev, alsa-utils-alsactl-dev, alsa-utils-alsaloop-dev, alsa-utils-alsamixer-dev, alsa-utils-alsatplg-dev, alsa-utils-alsaucm-dev, alsa-utils-amidi-dev, alsa-utils-amixer-dev, alsa-utils-aplay-dev, alsa-utils-aplaymidi-dev, alsa-utils-aplaymidi2-dev, alsa-utils-arecordmidi-dev, alsa-utils-arecordmidi2-dev, alsa-utils-aseqdump-dev, alsa-utils-aseqnet-dev, alsa-utils-aseqsend-dev, alsa-utils-axfer-dev, alsa-utils-iecset-dev, alsa-utils-nhlt-dmic-info-dev, alsa-utils-speaker-test-dev, bash-dev, glibc-dev, libatopology-dev, libsamplerate0-dev, ncurses-dev, ncurses-libformw-dev, ncurses-libmenuw-dev, ncurses-libncursesw-dev, ncurses-libpanelw-dev, ncurses-libtinfo-dev, udev-dev
+Section: devel
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 8dfb5816575ec422f2a8ffda2644fbaa
+SHA256sum: 3733fd0ce7b8852d581ca5791a7fd9c061d5deca02136400b7028c7aa00a6d6e
+Size: 904
+Filename: alsa-utils-dev_1.2.16-r0_aarch64.ipk
+Source: alsa-utils_1.2.16.bb
+Description: ALSA sound utilities - Development files
+OE: alsa-utils
+HomePage: http://www.alsa-project.org
+License: GPL-2.0-only
+Priority: optional
+
+Package: alsa-utils-doc
+Version: 1.2.16-r0
+Section: doc
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 50b0c9707498a047062a60f2a687ba4a
+SHA256sum: 54802883b96d90c140683b078f971fe5ff49afcf3e377668af504d52c5a391e7
+Size: 36816
+Filename: alsa-utils-doc_1.2.16-r0_aarch64.ipk
+Source: alsa-utils_1.2.16.bb
+Description: ALSA sound utilities - Documentation files
+OE: alsa-utils
+HomePage: http://www.alsa-project.org
+License: GPL-2.0-only
+Priority: optional
+
+Package: alsa-utils-iecset
+Version: 1.2.16-r0
+Depends: libasound2 (>= 1.2.16.1), libc6 (>= 2.44+git0+a19add984c)
+Section: console/utils
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 1f554c5a35a82a10090245f60bd5c926
+SHA256sum: d5517bf6ba8427087c3e1b0d4b09334c3c4dc1cde9931dea2ce769ae25f9fb8d
+Size: 8404
+Filename: alsa-utils-iecset_1.2.16-r0_aarch64.ipk
+Source: alsa-utils_1.2.16.bb
+Description: ALSA utility for setting/showing IEC958 (S/PDIF) status bits
+OE: alsa-utils
+HomePage: http://www.alsa-project.org
+License: GPL-2.0-only
+Priority: optional
+
+Package: alsa-utils-locale-de
+Version: 1.2.16-r0
+Provides: alsa-utils-locale, de-translation
+Recommends: virtual-locale-de
+Section: console/utils
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: b23085fea9e9b08cbf287b8c858fba26
+SHA256sum: 28a5c89bc22bd8c52bcc01ff63cb9716b0dac03ef8e636b1a5386fa9ad1b97c4
+Size: 10874
+Filename: alsa-utils-locale-de_1.2.16-r0_aarch64.ipk
+Source: alsa-utils_1.2.16.bb
+Description: ALSA sound utilities - de translations
+OE: alsa-utils
+HomePage: http://www.alsa-project.org
+License: GPL-2.0-only
+Priority: optional
+
+Package: alsa-utils-locale-eu
+Version: 1.2.16-r0
+Provides: alsa-utils-locale, eu-translation
+Recommends: virtual-locale-eu
+Section: console/utils
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: e943c55deb87fa3bfc4168464b9a3480
+SHA256sum: 90c6c64c646bc86c36e01742938b443fa2f17fa860cc639e21e2951ebc9a0924
+Size: 12016
+Filename: alsa-utils-locale-eu_1.2.16-r0_aarch64.ipk
+Source: alsa-utils_1.2.16.bb
+Description: ALSA sound utilities - eu translations
+OE: alsa-utils
+HomePage: http://www.alsa-project.org
+License: GPL-2.0-only
+Priority: optional
+
+Package: alsa-utils-locale-fr
+Version: 1.2.16-r0
+Provides: alsa-utils-locale, fr-translation
+Recommends: virtual-locale-fr
+Section: console/utils
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: df788ec74425934cbd6f4ebf5a9134ff
+SHA256sum: b11124aa1c9e1807b17cc2a1bebe6c613476c3983c3ac31f641b78a1ed1815b7
+Size: 11794
+Filename: alsa-utils-locale-fr_1.2.16-r0_aarch64.ipk
+Source: alsa-utils_1.2.16.bb
+Description: ALSA sound utilities - fr translations
+OE: alsa-utils
+HomePage: http://www.alsa-project.org
+License: GPL-2.0-only
+Priority: optional
+
+Package: alsa-utils-locale-ja
+Version: 1.2.16-r0
+Provides: alsa-utils-locale, ja-translation
+Recommends: virtual-locale-ja
+Section: console/utils
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: fae86efeb246eecb2c23b75f2ff5d1e5
+SHA256sum: e0ace8feb19209b8ca4e1ea90cfe59b93b969c131e61c7e87335a13859eb133a
+Size: 13962
+Filename: alsa-utils-locale-ja_1.2.16-r0_aarch64.ipk
+Source: alsa-utils_1.2.16.bb
+Description: ALSA sound utilities - ja translations
+OE: alsa-utils
+HomePage: http://www.alsa-project.org
+License: GPL-2.0-only
+Priority: optional
+
+Package: alsa-utils-locale-ka
+Version: 1.2.16-r0
+Provides: alsa-utils-locale, ka-translation
+Recommends: virtual-locale-ka
+Section: console/utils
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 90995a49b0831699dfd68755eb196092
+SHA256sum: 3205af7275d3b238671894642772760cfaa244638b2921ad9c11717fb7bbd006
+Size: 18550
+Filename: alsa-utils-locale-ka_1.2.16-r0_aarch64.ipk
+Source: alsa-utils_1.2.16.bb
+Description: ALSA sound utilities - ka translations
+OE: alsa-utils
+HomePage: http://www.alsa-project.org
+License: GPL-2.0-only
+Priority: optional
+
+Package: alsa-utils-locale-ko
+Version: 1.2.16-r0
+Provides: alsa-utils-locale, ko-translation
+Recommends: virtual-locale-ko
+Section: console/utils
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: efcfdd684b442ecaaa2f19cccfdff3ea
+SHA256sum: 5cb3d66029581d47423ed4f11d0305b0730340a574d43912843348a3c164e2a6
+Size: 12510
+Filename: alsa-utils-locale-ko_1.2.16-r0_aarch64.ipk
+Source: alsa-utils_1.2.16.bb
+Description: ALSA sound utilities - ko translations
+OE: alsa-utils
+HomePage: http://www.alsa-project.org
+License: GPL-2.0-only
+Priority: optional
+
+Package: alsa-utils-locale-ru
+Version: 1.2.16-r0
+Provides: alsa-utils-locale, ru-translation
+Recommends: virtual-locale-ru
+Section: console/utils
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 076bfbf5341aa85fe9a615f2869b1dbc
+SHA256sum: 93319fee5f77a856bd767d311ff0517549624a987b1f85e47f499db7a4553274
+Size: 5096
+Filename: alsa-utils-locale-ru_1.2.16-r0_aarch64.ipk
+Source: alsa-utils_1.2.16.bb
+Description: ALSA sound utilities - ru translations
+OE: alsa-utils
+HomePage: http://www.alsa-project.org
+License: GPL-2.0-only
+Priority: optional
+
+Package: alsa-utils-locale-sk
+Version: 1.2.16-r0
+Provides: alsa-utils-locale, sk-translation
+Recommends: virtual-locale-sk
+Section: console/utils
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: d1769d151736210c8a8ed0706d060a32
+SHA256sum: 53b5882e167325fa6ff1df9881ff780c525e274183726d7408942045bf555bd0
+Size: 12530
+Filename: alsa-utils-locale-sk_1.2.16-r0_aarch64.ipk
+Source: alsa-utils_1.2.16.bb
+Description: ALSA sound utilities - sk translations
+OE: alsa-utils
+HomePage: http://www.alsa-project.org
+License: GPL-2.0-only
+Priority: optional
+
+Package: alsa-utils-nhlt-dmic-info
+Version: 1.2.16-r0
+Depends: libc6 (>= 2.44+git0+a19add984c)
+Section: console/utils
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 33ff54a78213753b563b9e139cfbc64d
+SHA256sum: de1a0deb31a7caef5f4e182d8bd65dd609649a1cc461ce043c98ad3a1b9332ea
+Size: 6328
+Filename: alsa-utils-nhlt-dmic-info_1.2.16-r0_aarch64.ipk
+Source: alsa-utils_1.2.16.bb
+Description: Dumps microphone array information from ACPI NHLT table
+OE: alsa-utils
+HomePage: http://www.alsa-project.org
+License: GPL-2.0-only
+Priority: optional
+
+Package: alsa-utils-speaker-test
+Version: 1.2.16-r0
+Depends: libasound2 (>= 1.2.16.1), libc6 (>= 2.44+git0+a19add984c)
+Section: console/utils
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 0dbb739dfb72a8f5e9e97f0b68473a6f
+SHA256sum: b6d3052d599a7229f580d742a7e15f7340797786e182e8ecda1dc8669d44f482
+Size: 893396
+Filename: alsa-utils-speaker-test_1.2.16-r0_aarch64.ipk
+Source: alsa-utils_1.2.16.bb
+Description: ALSA surround speaker test utility
+OE: alsa-utils
+HomePage: http://www.alsa-project.org
+License: GPL-2.0-only
+Priority: optional
+
+Package: alsa-utils
+Version: 1.2.16-r0
+Depends: alsa-utils-aconnect, alsa-utils-alsa-info, alsa-utils-alsaconf, alsa-utils-alsactl, alsa-utils-alsaloop, alsa-utils-alsamixer, alsa-utils-alsatplg, alsa-utils-alsaucm, alsa-utils-amidi, alsa-utils-amixer, alsa-utils-aplay, alsa-utils-aplaymidi, alsa-utils-aplaymidi2, alsa-utils-arecordmidi, alsa-utils-arecordmidi2, alsa-utils-aseqdump, alsa-utils-aseqnet, alsa-utils-aseqsend, alsa-utils-axfer, alsa-utils-iecset, alsa-utils-nhlt-dmic-info, alsa-utils-speaker-test
+Section: console/utils
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 6923167495a86654e2cabaeeb56acd17
+SHA256sum: 2ec38724a5e0bb10a17c9f2c558d6d132126d478c3cadbbbabb7cb162e987f24
+Size: 746
+Filename: alsa-utils_1.2.16-r0_aarch64.ipk
+Source: alsa-utils_1.2.16.bb
+Description: ALSA sound utilities
+OE: alsa-utils
+HomePage: http://www.alsa-project.org
+License: GPL-2.0-only
+Priority: optional
+
+Package: attr-dbg
+Version: 2.6.0-r0
+Recommends: glibc-dbg, libattr-dbg
+Section: devel
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: b36592b3c3e1f218607cfabac063cd4b
+SHA256sum: aa1afe7ffd36490f750c0888542595a1a22bf06eb1aabe6af7ab4348763ef3b4
+Size: 101144
+Filename: attr-dbg_2.6.0-r0_aarch64.ipk
+Source: attr_2.6.0.bb
+Description: Utilities for manipulating filesystem extended attributes - Debugging files
+OE: attr
+HomePage: http://savannah.nongnu.org/projects/attr/
+License: GPL-2.0-or-later AND LGPL-2.1-or-later
+Priority: optional
+
+Package: attr-dev
+Version: 2.6.0-r0
+Depends: libattr
+Recommends: attr (= 2.6.0-r0), glibc-dev, libattr-dev, update-alternatives-opkg-dev
+Section: devel
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: c5aef3d192d9626d687365d6ddc27111
+SHA256sum: 896fdcae93e7b006aea83c59725014288c4c7dd319a7e70c03d7a169608c5b36
+Size: 4654
+Filename: attr-dev_2.6.0-r0_aarch64.ipk
+Source: attr_2.6.0.bb
+Description: Utilities for manipulating filesystem extended attributes - Development files
+OE: attr
+HomePage: http://savannah.nongnu.org/projects/attr/
+License: GPL-2.0-or-later AND LGPL-2.1-or-later
+Priority: optional
+
+Package: attr-doc
+Version: 2.6.0-r0
+Section: doc
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 323cacacfe83993347584aa7d0a67186
+SHA256sum: 870fcef92bfc18de233cb01b94efde6379db33d0968de4dcb8c41410213ee30f
+Size: 28564
+Filename: attr-doc_2.6.0-r0_aarch64.ipk
+Source: attr_2.6.0.bb
+Description: Utilities for manipulating filesystem extended attributes - Documentation files
+OE: attr
+HomePage: http://savannah.nongnu.org/projects/attr/
+License: GPL-2.0-or-later AND LGPL-2.1-or-later
+Priority: optional
+
+Package: attr-locale-cs
+Version: 2.6.0-r0
+Provides: attr-locale, cs-translation
+Recommends: virtual-locale-cs
+Section: libs
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: c7c33903f477bd1cfcbc7e20db4d2a29
+SHA256sum: e4eb58cb5d8e1536bd2c20ed190241c3fbdd2ea64a7474120adfe61c58f3c166
+Size: 2648
+Filename: attr-locale-cs_2.6.0-r0_aarch64.ipk
+Source: attr_2.6.0.bb
+Description: Utilities for manipulating filesystem extended attributes - cs translations
+OE: attr
+HomePage: http://savannah.nongnu.org/projects/attr/
+License: GPL-2.0-or-later AND LGPL-2.1-or-later
+Priority: optional
+
+Package: attr-locale-de
+Version: 2.6.0-r0
+Provides: attr-locale, de-translation
+Recommends: virtual-locale-de
+Section: libs
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 3db33444b5b21f7045271db4c03c5237
+SHA256sum: fed04ad5d825c32f703f27dd00bb0d9de599781c0d04b0723540abe3b112b6f9
+Size: 3556
+Filename: attr-locale-de_2.6.0-r0_aarch64.ipk
+Source: attr_2.6.0.bb
+Description: Utilities for manipulating filesystem extended attributes - de translations
+OE: attr
+HomePage: http://savannah.nongnu.org/projects/attr/
+License: GPL-2.0-or-later AND LGPL-2.1-or-later
+Priority: optional
+
+Package: attr-locale-en+boldquot
+Version: 2.6.0-r0
+Provides: attr-locale, en+boldquot-translation
+Recommends: virtual-locale-en+boldquot
+Section: libs
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 60f725e1cfc6568eede1935e4323a283
+SHA256sum: e4e1068cf8e17304aaa47cb6b1e2bcfb08de3d18c4cc92fba77776c6b0ab684b
+Size: 2748
+Filename: attr-locale-en+boldquot_2.6.0-r0_aarch64.ipk
+Source: attr_2.6.0.bb
+Description: Utilities for manipulating filesystem extended attributes - en@boldquot translations
+OE: attr
+HomePage: http://savannah.nongnu.org/projects/attr/
+License: GPL-2.0-or-later AND LGPL-2.1-or-later
+Priority: optional
+
+Package: attr-locale-en+quot
+Version: 2.6.0-r0
+Provides: attr-locale, en+quot-translation
+Recommends: virtual-locale-en+quot
+Section: libs
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 32ec0408fe09905df6bf8e3d23070a16
+SHA256sum: a7800fa50881b8a18cbf24f872347ae7fc5862c7eed39d2e881103eed2baf56b
+Size: 2722
+Filename: attr-locale-en+quot_2.6.0-r0_aarch64.ipk
+Source: attr_2.6.0.bb
+Description: Utilities for manipulating filesystem extended attributes - en@quot translations
+OE: attr
+HomePage: http://savannah.nongnu.org/projects/attr/
+License: GPL-2.0-or-later AND LGPL-2.1-or-later
+Priority: optional
+
+Package: attr-locale-es
+Version: 2.6.0-r0
+Provides: attr-locale, es-translation
+Recommends: virtual-locale-es
+Section: libs
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 3c6572f62db58d1bfda24d01ee43bafd
+SHA256sum: 7d7e0fea915000c63994015179f5c36a20c870a55d6d5ffb72f408256c538800
+Size: 2464
+Filename: attr-locale-es_2.6.0-r0_aarch64.ipk
+Source: attr_2.6.0.bb
+Description: Utilities for manipulating filesystem extended attributes - es translations
+OE: attr
+HomePage: http://savannah.nongnu.org/projects/attr/
+License: GPL-2.0-or-later AND LGPL-2.1-or-later
+Priority: optional
+
+Package: attr-locale-fr
+Version: 2.6.0-r0
+Provides: attr-locale, fr-translation
+Recommends: virtual-locale-fr
+Section: libs
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 0cfec9ebda128a73b5e3108f64a88b9d
+SHA256sum: b71c968ddef9c8355ead9f6f636fef0ee066dbd111a26e1541a0e3468acc84bd
+Size: 2644
+Filename: attr-locale-fr_2.6.0-r0_aarch64.ipk
+Source: attr_2.6.0.bb
+Description: Utilities for manipulating filesystem extended attributes - fr translations
+OE: attr
+HomePage: http://savannah.nongnu.org/projects/attr/
+License: GPL-2.0-or-later AND LGPL-2.1-or-later
+Priority: optional
+
+Package: attr-locale-gl
+Version: 2.6.0-r0
+Provides: attr-locale, gl-translation
+Recommends: virtual-locale-gl
+Section: libs
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 1d22b78a8d9e581dd85eb3a0d96c060e
+SHA256sum: 589a0eb9960a7c3ba958380069dd91f792dcc296fbb7beb1a4fce31ebc921c92
+Size: 2458
+Filename: attr-locale-gl_2.6.0-r0_aarch64.ipk
+Source: attr_2.6.0.bb
+Description: Utilities for manipulating filesystem extended attributes - gl translations
+OE: attr
+HomePage: http://savannah.nongnu.org/projects/attr/
+License: GPL-2.0-or-later AND LGPL-2.1-or-later
+Priority: optional
+
+Package: attr-locale-ka
+Version: 2.6.0-r0
+Provides: attr-locale, ka-translation
+Recommends: virtual-locale-ka
+Section: libs
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 15cb7033b5e5e04ce5130113fc13e0ed
+SHA256sum: 5f1758a9c3248afd834ecc49f935a1abeadb5301df93d6d1b06cda61fbfb5b6f
+Size: 2938
+Filename: attr-locale-ka_2.6.0-r0_aarch64.ipk
+Source: attr_2.6.0.bb
+Description: Utilities for manipulating filesystem extended attributes - ka translations
+OE: attr
+HomePage: http://savannah.nongnu.org/projects/attr/
+License: GPL-2.0-or-later AND LGPL-2.1-or-later
+Priority: optional
+
+Package: attr-locale-nl
+Version: 2.6.0-r0
+Provides: attr-locale, nl-translation
+Recommends: virtual-locale-nl
+Section: libs
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: f70c447b0570cb6f772053fc8db62c84
+SHA256sum: b43aa8e726c8a3578cf74dc350c2f29d1a2bc225a87c500f6f67bdc58193df7c
+Size: 2520
+Filename: attr-locale-nl_2.6.0-r0_aarch64.ipk
+Source: attr_2.6.0.bb
+Description: Utilities for manipulating filesystem extended attributes - nl translations
+OE: attr
+HomePage: http://savannah.nongnu.org/projects/attr/
+License: GPL-2.0-or-later AND LGPL-2.1-or-later
+Priority: optional
+
+Package: attr-locale-pl
+Version: 2.6.0-r0
+Provides: attr-locale, pl-translation
+Recommends: virtual-locale-pl
+Section: libs
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: e622e028b7997e9b5f90b7a41f2b79c8
+SHA256sum: ead89b9155c82ca847b958087188dd850b52c6f6cd6439f0f7ec29bee7516394
+Size: 2584
+Filename: attr-locale-pl_2.6.0-r0_aarch64.ipk
+Source: attr_2.6.0.bb
+Description: Utilities for manipulating filesystem extended attributes - pl translations
+OE: attr
+HomePage: http://savannah.nongnu.org/projects/attr/
+License: GPL-2.0-or-later AND LGPL-2.1-or-later
+Priority: optional
+
+Package: attr-locale-sv
+Version: 2.6.0-r0
+Provides: attr-locale, sv-translation
+Recommends: virtual-locale-sv
+Section: libs
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 9142b0ce5ff0ed3138994a5fd41a61ba
+SHA256sum: f5378517eeb3274e84f23a853eb33108b60788a717c8ff9474dd7ca306444bd9
+Size: 2070
+Filename: attr-locale-sv_2.6.0-r0_aarch64.ipk
+Source: attr_2.6.0.bb
+Description: Utilities for manipulating filesystem extended attributes - sv translations
+OE: attr
+HomePage: http://savannah.nongnu.org/projects/attr/
+License: GPL-2.0-or-later AND LGPL-2.1-or-later
+Priority: optional
+
+Package: attr
+Version: 2.6.0-r0
+Depends: libattr1 (>= 2.6.0), libc6 (>= 2.44+git0+a19add984c), update-alternatives-opkg
+Section: libs
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 04a691074fd1802d014d771814ec3b44
+SHA256sum: 04580f60cdc33329391adde5b3c94a9b4964d21af942d5fe556b1b0d987912e0
+Size: 22386
+Filename: attr_2.6.0-r0_aarch64.ipk
+Source: attr_2.6.0.bb
+Description: Utilities for manipulating filesystem extended attributes
+OE: attr
+HomePage: http://savannah.nongnu.org/projects/attr/
+License: GPL-2.0-or-later
+Priority: optional
+
+Package: autofs-dbg
+Version: 5.2.1-r0
+Recommends: glibc-dbg, libnsl2-dbg, libtirpc-dbg
+Section: devel
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 49d73812bf4a72de51876bc5d33b7ca3
+SHA256sum: 0ee8928ecb524259d307bce030cbf506caf88d92e5e4d29c12d716669a64fa2a
+Size: 1064018
+Filename: autofs-dbg_5.2.1-r0_aarch64.ipk
+Source: autofs_5.2.1.bb
+Description: Kernel based automounter for linux - Debugging files
+OE: autofs
+License: GPL-2.0-only
+Priority: optional
+
+Package: autofs-dev
+Version: 5.2.1-r0
+Recommends: autofs (= 5.2.1-r0), e2fsprogs-dev, glibc-dev, initscripts-dev, libnsl2-dev, libtirpc-dev, openssl-dev, update-rc.d-dev, util-linux-dev
+Section: devel
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 45ef7a3c0531767b6482c3a1d3fba20e
+SHA256sum: 0e9a1ce6ded407aebbe7f4f5e702721a6ea057736388e62f92c77247fe53b7d3
+Size: 676
+Filename: autofs-dev_5.2.1-r0_aarch64.ipk
+Source: autofs_5.2.1.bb
+Description: Kernel based automounter for linux - Development files
+OE: autofs
+License: GPL-2.0-only
+Priority: optional
+
+Package: autofs-doc
+Version: 5.2.1-r0
+Section: doc
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 89bf8a3bcba294e56ab07f5887c8ba80
+SHA256sum: e23ed36e76c9b0985d34cd1a95db6cd01525c4220f59130caa253d866422c59e
+Size: 24632
+Filename: autofs-doc_5.2.1-r0_aarch64.ipk
+Source: autofs_5.2.1.bb
+Description: Kernel based automounter for linux - Documentation files
+OE: autofs
+License: GPL-2.0-only
+Priority: optional
+
+Package: autofs
+Version: 5.2.1-r0
+Depends: libc6 (>= 2.44+git0+a19add984c), libnsl3 (>= 2.0.1), libtirpc3 (>= 1.3.8)
+Provides: autofs-systemd
+Replaces: autofs-systemd
+Conflicts: autofs-systemd
+Recommends: update-rc.d
+Section: utils
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: b766e3ec485c72e1c6c644584e81b988
+SHA256sum: 21efda28916df391cdb4067cb0037d5ad1bfb9991c0ebd71f3bc13efdfa3a29f
+Size: 302254
+Filename: autofs_5.2.1-r0_aarch64.ipk
+Source: autofs_5.2.1.bb
+Description: Kernel based automounter for linux
+OE: autofs
+License: GPL-2.0-only
+Priority: optional
+
+Package: avahi-autoipd
+Version: 0.9~rc5-r0
+Depends: base-files, base-passwd, libc6 (>= 2.44+git0+a19add984c), libdaemon0 (>= 0.14), shadow
+Section: network
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: bf41ada328dc3af3acd403fa82e18d75
+SHA256sum: 81e1cd9f6966a4186942922877c3e2c9605bccdc3852db1830cb1f8f368d9db8
+Size: 22500
+Filename: avahi-autoipd_0.9~rc5-r0_aarch64.ipk
+Source: avahi_0.9.bb
+Description: Avahi IPv4LL network address configuration daemon
+OE: avahi
+HomePage: http://avahi.org
+License: LGPL-2.1-or-later
+Priority: optional
+
+Package: avahi-daemon
+Version: 0.9~rc5-r0
+Depends: base-files, base-passwd, libavahi-common3 (>= 0.9~rc5), libavahi-core7 (>= 0.9~rc5), libc6 (>= 2.44+git0+a19add984c), libcap (>= 2.78), libdaemon0 (>= 0.14), libdbus-1-3 (>= 1.16.6), libexpat1 (>= 2.11.0), shadow
+Recommends: avahi-libnss-mdns, update-rc.d
+Section: network
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 57f06698f7e426a43ff1b63a6e837dc4
+SHA256sum: b352abdccb9ef6b1764752d7394f18cb7d4130d51d9398da2a81e782c054a6bb
+Size: 66494
+Filename: avahi-daemon_0.9~rc5-r0_aarch64.ipk
+Source: avahi_0.9.bb
+Description: Avahi IPv4LL network address configuration daemon
+OE: avahi
+HomePage: http://avahi.org
+License: LGPL-2.1-or-later
+Priority: optional
+
+Package: avahi-dbg
+Version: 0.9~rc5-r0
+Recommends: dbus-dbg, dbus-lib-dbg, expat-dbg, glib-2.0-dbg, glibc-dbg, libavahi-client-dbg, libavahi-common-dbg, libavahi-core-dbg, libavahi-glib-dbg, libcap-dbg, libdaemon-dbg
+Section: devel
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: bacaef2383b0299f0b36dbb1888bd8ab
+SHA256sum: 8045343e46b7934f9505898c92a1a1b3b9a3f1e0d02162b089c2a5762c4335a2
+Size: 1079670
+Filename: avahi-dbg_0.9~rc5-r0_aarch64.ipk
+Source: avahi_0.9.bb
+Description: Avahi IPv4LL network address configuration daemon - Debugging files
+OE: avahi
+HomePage: http://avahi.org
+License: GPL-2.0-or-later AND LGPL-2.1-or-later
+Priority: optional
+
+Package: avahi-dev
+Version: 0.9~rc5-r0
+Depends: dbus-dev, glib-2.0-dev, libavahi-client, libavahi-common, libavahi-compat-libdnssd, libavahi-core, libavahi-glib, libavahi-gobject
+Recommends: avahi-daemon (= 0.9~rc5-r0), avahi-daemon-dev, base-files-dev, base-passwd-dev, dbus-dev, dbus-lib-dev, expat-dev, glib-2.0-dev, glibc-dev, gobject-introspection-dev, initscripts-dev, libavahi-client-dev, libavahi-common-dev, libavahi-compat-libdnssd-dev, libavahi-core-dev, libavahi-core7 (= 0.9~rc5-r0), libavahi-glib-dev, libavahi-gobject-dev, libcap-dev, libdaemon-dev, shadow-dev, shadow-sysroot-dev, update-rc.d-dev
+Section: devel
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 8e8fd696693aac0b7431ff35508b97a6
+SHA256sum: f4b220db270a324bbdf097ae0e86815673c7dc85fa2397fd8fcc292a6461e139
+Size: 58582
+Filename: avahi-dev_0.9~rc5-r0_aarch64.ipk
+Source: avahi_0.9.bb
+Description: Avahi IPv4LL network address configuration daemon - Development files
+OE: avahi
+HomePage: http://avahi.org
+License: GPL-2.0-or-later AND LGPL-2.1-or-later
+Priority: optional
+
+Package: avahi-dnsconfd
+Version: 0.9~rc5-r0
+Depends: avahi-daemon, libavahi-common3 (>= 0.9~rc5), libc6 (>= 2.44+git0+a19add984c), libdaemon0 (>= 0.14)
+Recommends: update-rc.d
+Section: network
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 0b7a2fe16feba893b481ce3f676c4b0a
+SHA256sum: f8313ef5e1b1668184e058efd1c42cb95306fa0c5c455347996f1c705413314f
+Size: 12046
+Filename: avahi-dnsconfd_0.9~rc5-r0_aarch64.ipk
+Source: avahi_0.9.bb
+Description: Avahi IPv4LL network address configuration daemon
+OE: avahi
+HomePage: http://avahi.org
+License: LGPL-2.1-or-later
+Priority: optional
+
+Package: avahi-doc
+Version: 0.9~rc5-r0
+Section: doc
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 5a95c6a8fb5fd866162096704b4d91cf
+SHA256sum: 1c8f0b59398bc8598d5825494ae9501ca4ed8f4b970781862d8da63b7f391a35
+Size: 1666
+Filename: avahi-doc_0.9~rc5-r0_aarch64.ipk
+Source: avahi_0.9.bb
+Description: Avahi IPv4LL network address configuration daemon - Documentation files
+OE: avahi
+HomePage: http://avahi.org
+License: GPL-2.0-or-later AND LGPL-2.1-or-later
+Priority: optional
+
+Package: avahi-libnss-mdns-dbg
+Version: 0.15.1-r0
+Recommends: glibc-dbg
+Section: devel
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: a5bdf6adc871487d3fa30541992d6941
+SHA256sum: bd97bb3bd8a4bf44c20101d5dd5949d20f839b2db3224d23f970b31dd578aae5
+Size: 45392
+Filename: avahi-libnss-mdns-dbg_0.15.1-r0_aarch64.ipk
+Source: avahi-libnss-mdns_0.15.1.bb
+Description: Name Service Switch module for Multicast DNS (zeroconf) name resolution - Debugging files
+OE: avahi-libnss-mdns
+HomePage: https://github.com/lathiat/nss-mdns
+License: LGPL-2.1-or-later
+Priority: optional
+
+Package: avahi-libnss-mdns-dev
+Version: 0.15.1-r0
+Recommends: avahi-daemon-dev, avahi-dev, avahi-libnss-mdns (= 0.15.1-r0), glibc-dev
+Section: devel
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: e1e72c0caf982916c4839e33fd29395e
+SHA256sum: eaafb0d3cc323c95aff678b520adc47187ba6165bd1b1158e4730550ebac4183
+Size: 866
+Filename: avahi-libnss-mdns-dev_0.15.1-r0_aarch64.ipk
+Source: avahi-libnss-mdns_0.15.1.bb
+Description: Name Service Switch module for Multicast DNS (zeroconf) name resolution - Development files
+OE: avahi-libnss-mdns
+HomePage: https://github.com/lathiat/nss-mdns
+License: LGPL-2.1-or-later
+Priority: optional
+
+Package: avahi-libnss-mdns
+Version: 0.15.1-r0
+Depends: avahi-daemon, libc6 (>= 2.44+git0+a19add984c)
+Provides: libnss-mdns
+Section: libs
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: a1668d569b49c758d221bb03a6011786
+SHA256sum: cf4e570d41cfb77817f7217b279855bbe50ac5b47596549ec199a87ca9c286b1
+Size: 14594
+Filename: avahi-libnss-mdns_0.15.1-r0_aarch64.ipk
+Source: avahi-libnss-mdns_0.15.1.bb
+Description: Name Service Switch module for Multicast DNS (zeroconf) name resolution
+OE: avahi-libnss-mdns
+HomePage: https://github.com/lathiat/nss-mdns
+License: LGPL-2.1-or-later
+Priority: optional
+
+Package: avahi-locale
+Version: 0.9~rc5-r0
+Section: network
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: f7ed6d27aabacc476f482da1d6e0b6b7
+SHA256sum: bbc8ebe8dfc6f2070a85840d1df5bfd859ee68de96ec7841c9357d41d12d7ec2
+Size: 147574
+Filename: avahi-locale_0.9~rc5-r0_aarch64.ipk
+Source: avahi_0.9.bb
+Description: Avahi IPv4LL network address configuration daemon
+OE: avahi
+HomePage: http://avahi.org
+License: GPL-2.0-or-later AND LGPL-2.1-or-later
+Priority: optional
+
+Package: avahi-utils
+Version: 0.9~rc5-r0
+Depends: libavahi-client3 (>= 0.9~rc5), libavahi-common3 (>= 0.9~rc5), libc6 (>= 2.44+git0+a19add984c)
+Section: network
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: a36c6ad78e60237eb8d0841c51e3575f
+SHA256sum: 95e6edaaa294b9b6e876a97a69bb0b4bcd0ce0fe10f2ce7f3b6b4ad78e4a852d
+Size: 21474
+Filename: avahi-utils_0.9~rc5-r0_aarch64.ipk
+Source: avahi_0.9.bb
+Description: Avahi IPv4LL network address configuration daemon
+OE: avahi
+HomePage: http://avahi.org
+License: LGPL-2.1-or-later
+Priority: optional
+
+Package: base-passwd-dbg
+Version: 3.6.8-r0
+Recommends: glibc-dbg
+Section: devel
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 8cfbc0e71d9bcfe7ae7b4eb4626efcc0
+SHA256sum: 78ec7cfa2f56f7b11f07ba24ea2386a9ac58b33512326fff966f49014a4c1be2
+Size: 45118
+Filename: base-passwd-dbg_3.6.8-r0_aarch64.ipk
+Source: base-passwd_3.6.8.bb
+Description: Base system master password/group files - Debugging files
+OE: base-passwd
+HomePage: https://launchpad.net/base-passwd
+License: GPL-2.0-only
+Priority: optional
+
+Package: base-passwd-dev
+Version: 3.6.8-r0
+Recommends: base-passwd (= 3.6.8-r0), glibc-dev
+Section: devel
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 772f0de20333a83f243cb25eca22feb5
+SHA256sum: 98c7ef3517dac1c06ce6ab5e40f14201ea9964113a1be3b9e5e7f643c73fc5b8
+Size: 746
+Filename: base-passwd-dev_3.6.8-r0_aarch64.ipk
+Source: base-passwd_3.6.8.bb
+Description: Base system master password/group files - Development files
+OE: base-passwd
+HomePage: https://launchpad.net/base-passwd
+License: GPL-2.0-only
+Priority: optional
+
+Package: base-passwd-doc
+Version: 3.6.8-r0
+Section: doc
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: c0f7cc3b7bcfe1c897b39e07b9cf128d
+SHA256sum: 98d578c03bfd0f1b57252133eb012c75e374adddd0497ef2ec4d98130b446758
+Size: 18648
+Filename: base-passwd-doc_3.6.8-r0_aarch64.ipk
+Source: base-passwd_3.6.8.bb
+Description: Base system master password/group files - Documentation files
+OE: base-passwd
+HomePage: https://launchpad.net/base-passwd
+License: GPL-2.0-only
+Priority: optional
+
+Package: base-passwd-update
+Version: 3.6.8-r0
+Depends: libc6 (>= 2.44+git0+a19add984c)
+Section: base
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 48f0e227c0270882c9b901d1967f9174
+SHA256sum: ecbbb0ffaca8953c3f25ab91c8586c92be50635caa5f08bdb8d7f3a90a9c840a
+Size: 15112
+Filename: base-passwd-update_3.6.8-r0_aarch64.ipk
+Source: base-passwd_3.6.8.bb
+Description: Base system master password/group files
+OE: base-passwd
+HomePage: https://launchpad.net/base-passwd
+License: GPL-2.0-only
+Priority: optional
+
+Package: base-passwd
+Version: 3.6.8-r0
+Section: base
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 63eede0ecf722e1e32fb0820ecffb136
+SHA256sum: 529ca2cf7f1af2f6287d3ef1852ea65a193f9151941cda06e17498dd456e7780
+Size: 1290
+Filename: base-passwd_3.6.8-r0_aarch64.ipk
+Source: base-passwd_3.6.8.bb
+Description: Base system master password/group files
+OE: base-passwd
+HomePage: https://launchpad.net/base-passwd
+License: GPL-2.0-only
+Priority: optional
+
+Package: bash-bashbug
+Version: 5.3-r0
+Section: base/shell
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 2b463283d77e2c7fbd175891e9956d2a
+SHA256sum: a99b9578d7c644176d9bf3347594f6a7faefff345746b5cba0b3700e0b86e93c
+Size: 4082
+Filename: bash-bashbug_5.3-r0_aarch64.ipk
+Source: bash_5.3.bb
+Description: An sh-compatible command language interpreter
+OE: bash
+HomePage: http://tiswww.case.edu/php/chet/bash/bashtop.html
+License: GPL-3.0-or-later
+Priority: optional
+
+Package: bash-completion-dbg
+Version: 2.19.0-r0
+Section: devel
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 026326487128e3567dff9fd5cf1ed33c
+SHA256sum: bd421c7421d804062995caca6b3f37b36ed959e0a05eec64698a77c856a052ad
+Size: 736
+Filename: bash-completion-dbg_2.19.0-r0_aarch64.ipk
+Source: bash-completion_2.19.0.bb
+Description: Programmable Completion for Bash 4 - Debugging files
+OE: bash-completion
+HomePage: https://github.com/scop/bash-completion
+License: GPL-2.0-only
+Priority: optional
+
+Package: bash-completion-dev
+Version: 2.19.0-r0
+Recommends: bash-completion (= 2.19.0-r0), bash-dev
+Section: devel
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 95e17867f8acb11bc364304383def9d0
+SHA256sum: a6c3ffed26625bf982411304a0a50031f4d9a7908561b70349904f63567e7ed2
+Size: 1426
+Filename: bash-completion-dev_2.19.0-r0_aarch64.ipk
+Source: bash-completion_2.19.0.bb
+Description: Programmable Completion for Bash 4 - Development files
+OE: bash-completion
+HomePage: https://github.com/scop/bash-completion
+License: GPL-2.0-only
+Priority: optional
+
+Package: bash-completion-extra
+Version: 2.19.0-r0
+Section: console/utils
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 1c6b47855b125a69b37114360ad65f32
+SHA256sum: 1e5ec2279f24ada091d0abad72d2087077494a8194e92a6e1917852debc29bfd
+Size: 1720
+Filename: bash-completion-extra_2.19.0-r0_aarch64.ipk
+Source: bash-completion_2.19.0.bb
+Description: Programmable Completion for Bash 4
+OE: bash-completion
+HomePage: https://github.com/scop/bash-completion
+License: GPL-2.0-only
+Priority: optional
+
+Package: bash-completion
+Version: 2.19.0-r0
+Depends: bash
+Section: console/utils
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 4304cc0f7fcd9bc390bd997088efb6a0
+SHA256sum: bf206beaa97b47be398de6cc7e301f83a77b967763357a2d62cd9e9519362d5a
+Size: 253800
+Filename: bash-completion_2.19.0-r0_aarch64.ipk
+Source: bash-completion_2.19.0.bb
+Description: Programmable Completion for Bash 4
+OE: bash-completion
+HomePage: https://github.com/scop/bash-completion
+License: GPL-2.0-only
+Priority: optional
+
+Package: bash-dbg
+Version: 5.3-r0
+Recommends: glibc-dbg, ncurses-libtinfo-dbg
+Section: devel
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: f2efa46ccc427870be7225c314e081b7
+SHA256sum: e903a773e16ff35daea22b6c99d4862cd9201995705b6c9d52b96c91753e03b5
+Size: 3096774
+Filename: bash-dbg_5.3-r0_aarch64.ipk
+Source: bash_5.3.bb
+Description: An sh-compatible command language interpreter - Debugging files
+OE: bash
+HomePage: http://tiswww.case.edu/php/chet/bash/bashtop.html
+License: GPL-3.0-or-later
+Priority: optional
+
+Package: bash-dev
+Version: 5.3-r0
+Recommends: base-files-dev, bash (= 5.3-r0), glibc-dev, ncurses-dev, ncurses-libtinfo-dev, update-alternatives-opkg-dev
+Section: devel
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 8c09408afc07cab3a3f8761257f80522
+SHA256sum: b6a9cb74afdeb48d5c44fa6bef4b7e19709db323d9a4b9d0026b3861126b9dcb
+Size: 79670
+Filename: bash-dev_5.3-r0_aarch64.ipk
+Source: bash_5.3.bb
+Description: An sh-compatible command language interpreter - Development files
+OE: bash
+HomePage: http://tiswww.case.edu/php/chet/bash/bashtop.html
+License: GPL-3.0-or-later
+Priority: optional
+
+Package: bash-doc
+Version: 5.3-r0
+Section: doc
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 668c9eb31882e84b7cc6282cb75dc266
+SHA256sum: a3cce4e33f0abe6fa466bfc842848e6fa9f5daadb08ba7c260ba01da503afc83
+Size: 683446
+Filename: bash-doc_5.3-r0_aarch64.ipk
+Source: bash_5.3.bb
+Description: An sh-compatible command language interpreter - Documentation files
+OE: bash
+HomePage: http://tiswww.case.edu/php/chet/bash/bashtop.html
+License: GPL-3.0-or-later
+Priority: optional
+
+Package: bash-loadable
+Version: 5.3-r0
+Depends: bash, libc6 (>= 2.44+git0+a19add984c)
+Section: base/shell
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: d2bbbb29163cbed36037cbba8bde7424
+SHA256sum: e8770517518a24381563175bf1b87fe81ee30d87e5187c30b9490a70c5a74734
+Size: 110112
+Filename: bash-loadable_5.3-r0_aarch64.ipk
+Source: bash_5.3.bb
+Description: An sh-compatible command language interpreter
+OE: bash
+HomePage: http://tiswww.case.edu/php/chet/bash/bashtop.html
+License: GPL-3.0-or-later
+Priority: optional
+
+Package: bash-locale-af
+Version: 5.3-r0
+Provides: af-translation, bash-locale
+Recommends: virtual-locale-af
+Section: base/shell
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: a944973a7e04e3248c0daaa40ab66876
+SHA256sum: 4bb75fcb08873b80fdd19a71c3f11e36d890d5ada28103701fbcd801eb28ab6a
+Size: 1684
+Filename: bash-locale-af_5.3-r0_aarch64.ipk
+Source: bash_5.3.bb
+Description: An sh-compatible command language interpreter - af translations
+OE: bash
+HomePage: http://tiswww.case.edu/php/chet/bash/bashtop.html
+License: GPL-3.0-or-later
+Priority: optional
+
+Package: bash-locale-bg
+Version: 5.3-r0
+Provides: bash-locale, bg-translation
+Recommends: virtual-locale-bg
+Section: base/shell
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 1abf5cd90c4337648ac1aad2cfe1160b
+SHA256sum: f692cedfcef58210701d0d3b25baaf211ca7b1d7b633f99e4eaf4cd9f1cb86fa
+Size: 70966
+Filename: bash-locale-bg_5.3-r0_aarch64.ipk
+Source: bash_5.3.bb
+Description: An sh-compatible command language interpreter - bg translations
+OE: bash
+HomePage: http://tiswww.case.edu/php/chet/bash/bashtop.html
+License: GPL-3.0-or-later
+Priority: optional
+
+Package: bash-locale-ca
+Version: 5.3-r0
+Provides: bash-locale, ca-translation
+Recommends: virtual-locale-ca
+Section: base/shell
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 33d59e5012019f24f71dfdf7f852d585
+SHA256sum: 088d3b1ca923d31f802ef4e86e46a826f26921dca1a53437c7328c450d27c624
+Size: 43216
+Filename: bash-locale-ca_5.3-r0_aarch64.ipk
+Source: bash_5.3.bb
+Description: An sh-compatible command language interpreter - ca translations
+OE: bash
+HomePage: http://tiswww.case.edu/php/chet/bash/bashtop.html
+License: GPL-3.0-or-later
+Priority: optional
+
+Package: bash-locale-cs
+Version: 5.3-r0
+Provides: bash-locale, cs-translation
+Recommends: virtual-locale-cs
+Section: base/shell
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 7627471891f41862c21da3c771001535
+SHA256sum: 2c8aae1208525b11e79104a5babcb93b3bf713af7eeefc46be8497af2fcfd75a
+Size: 64310
+Filename: bash-locale-cs_5.3-r0_aarch64.ipk
+Source: bash_5.3.bb
+Description: An sh-compatible command language interpreter - cs translations
+OE: bash
+HomePage: http://tiswww.case.edu/php/chet/bash/bashtop.html
+License: GPL-3.0-or-later
+Priority: optional
+
+Package: bash-locale-da
+Version: 5.3-r0
+Provides: bash-locale, da-translation
+Recommends: virtual-locale-da
+Section: base/shell
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: b8ab762aa0acd1d88a7a6425c0d30b03
+SHA256sum: 626c123594595c5299c11f9407ed2ef7f053f7ea0e9831a89d853884c0711e3c
+Size: 23740
+Filename: bash-locale-da_5.3-r0_aarch64.ipk
+Source: bash_5.3.bb
+Description: An sh-compatible command language interpreter - da translations
+OE: bash
+HomePage: http://tiswww.case.edu/php/chet/bash/bashtop.html
+License: GPL-3.0-or-later
+Priority: optional
+
+Package: bash-locale-de
+Version: 5.3-r0
+Provides: bash-locale, de-translation
+Recommends: virtual-locale-de
+Section: base/shell
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 7cda84cb4e7730eb9e8689b6db36078e
+SHA256sum: ff4dfff8e46ba4a4559ff2f7542b026cdb56ead4883138c44f4ae4ae8db19ec1
+Size: 60762
+Filename: bash-locale-de_5.3-r0_aarch64.ipk
+Source: bash_5.3.bb
+Description: An sh-compatible command language interpreter - de translations
+OE: bash
+HomePage: http://tiswww.case.edu/php/chet/bash/bashtop.html
+License: GPL-3.0-or-later
+Priority: optional
+
+Package: bash-locale-el
+Version: 5.3-r0
+Provides: bash-locale, el-translation
+Recommends: virtual-locale-el
+Section: base/shell
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 5024e17059a5c101327c18eb76afd04c
+SHA256sum: 5f64f4311c1862ea0295106050dda27b5385bc1c471b00e841f0592394d6c418
+Size: 26858
+Filename: bash-locale-el_5.3-r0_aarch64.ipk
+Source: bash_5.3.bb
+Description: An sh-compatible command language interpreter - el translations
+OE: bash
+HomePage: http://tiswww.case.edu/php/chet/bash/bashtop.html
+License: GPL-3.0-or-later
+Priority: optional
+
+Package: bash-locale-en+boldquot
+Version: 5.3-r0
+Provides: bash-locale, en+boldquot-translation
+Recommends: virtual-locale-en+boldquot
+Section: base/shell
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: c6bbf4635c701a41f6b1c4513ba03859
+SHA256sum: ac9456fe47e874cdd78235ed4fed53fe0bfa9884226fb0cf096bfcbd89611845
+Size: 37036
+Filename: bash-locale-en+boldquot_5.3-r0_aarch64.ipk
+Source: bash_5.3.bb
+Description: An sh-compatible command language interpreter - en@boldquot translations
+OE: bash
+HomePage: http://tiswww.case.edu/php/chet/bash/bashtop.html
+License: GPL-3.0-or-later
+Priority: optional
+
+Package: bash-locale-en+quot
+Version: 5.3-r0
+Provides: bash-locale, en+quot-translation
+Recommends: virtual-locale-en+quot
+Section: base/shell
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: d3a85dd5a97e6d27e29fca50d81d6064
+SHA256sum: 60a88bbe5079642c56e81bae3b76dfa52ec2c49c5aff26699f708096946c4b98
+Size: 37202
+Filename: bash-locale-en+quot_5.3-r0_aarch64.ipk
+Source: bash_5.3.bb
+Description: An sh-compatible command language interpreter - en@quot translations
+OE: bash
+HomePage: http://tiswww.case.edu/php/chet/bash/bashtop.html
+License: GPL-3.0-or-later
+Priority: optional
+
+Package: bash-locale-eo
+Version: 5.3-r0
+Provides: bash-locale, eo-translation
+Recommends: virtual-locale-eo
+Section: base/shell
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 38e95d5e004316b776116cbac17d790c
+SHA256sum: 16e70a4813624cb1cafe844e40fe862898987a97604b244ef0189cc339a469e0
+Size: 43168
+Filename: bash-locale-eo_5.3-r0_aarch64.ipk
+Source: bash_5.3.bb
+Description: An sh-compatible command language interpreter - eo translations
+OE: bash
+HomePage: http://tiswww.case.edu/php/chet/bash/bashtop.html
+License: GPL-3.0-or-later
+Priority: optional
+
+Package: bash-locale-es
+Version: 5.3-r0
+Provides: bash-locale, es-translation
+Recommends: virtual-locale-es
+Section: base/shell
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 284301142f3fec7905c11bcaa05a1d87
+SHA256sum: 31dab60cc2b74e58657dac3f8d1a1f250b2ceb6af96a2665297786d87a4f1bd5
+Size: 60658
+Filename: bash-locale-es_5.3-r0_aarch64.ipk
+Source: bash_5.3.bb
+Description: An sh-compatible command language interpreter - es translations
+OE: bash
+HomePage: http://tiswww.case.edu/php/chet/bash/bashtop.html
+License: GPL-3.0-or-later
+Priority: optional
+
+Package: bash-locale-et
+Version: 5.3-r0
+Provides: bash-locale, et-translation
+Recommends: virtual-locale-et
+Section: base/shell
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: c21bac5b8943f7a016ede6e81df16ac3
+SHA256sum: 2a6c48e29206d1096dcce13443b83d70e1f8d6e484d08a140a6d2ee2df0939dd
+Size: 12508
+Filename: bash-locale-et_5.3-r0_aarch64.ipk
+Source: bash_5.3.bb
+Description: An sh-compatible command language interpreter - et translations
+OE: bash
+HomePage: http://tiswww.case.edu/php/chet/bash/bashtop.html
+License: GPL-3.0-or-later
+Priority: optional
+
+Package: bash-locale-fi
+Version: 5.3-r0
+Provides: bash-locale, fi-translation
+Recommends: virtual-locale-fi
+Section: base/shell
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 492bc2a5ea0a7f1f1e47209db389bfef
+SHA256sum: 2e9e367a9335213d5ea852097391b0044ea3a1dfc399a25ce28b07e901ab74c6
+Size: 24844
+Filename: bash-locale-fi_5.3-r0_aarch64.ipk
+Source: bash_5.3.bb
+Description: An sh-compatible command language interpreter - fi translations
+OE: bash
+HomePage: http://tiswww.case.edu/php/chet/bash/bashtop.html
+License: GPL-3.0-or-later
+Priority: optional
+
+Package: bash-locale-fr
+Version: 5.3-r0
+Provides: bash-locale, fr-translation
+Recommends: virtual-locale-fr
+Section: base/shell
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 4931ff93a3a17c393a6673760897f9a2
+SHA256sum: 5eb4185e37702e0d41c1eadaf333a0a2471c2f87a04e754dc55ba51fafeac534
+Size: 62342
+Filename: bash-locale-fr_5.3-r0_aarch64.ipk
+Source: bash_5.3.bb
+Description: An sh-compatible command language interpreter - fr translations
+OE: bash
+HomePage: http://tiswww.case.edu/php/chet/bash/bashtop.html
+License: GPL-3.0-or-later
+Priority: optional
+
+Package: bash-locale-ga
+Version: 5.3-r0
+Provides: bash-locale, ga-translation
+Recommends: virtual-locale-ga
+Section: base/shell
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 730c6dabec49dfe39834a4fcdfe542f0
+SHA256sum: e76944f4b0b39f44b0f73bb3e18a1a524d74410598064f77abb79fb895b07a71
+Size: 35168
+Filename: bash-locale-ga_5.3-r0_aarch64.ipk
+Source: bash_5.3.bb
+Description: An sh-compatible command language interpreter - ga translations
+OE: bash
+HomePage: http://tiswww.case.edu/php/chet/bash/bashtop.html
+License: GPL-3.0-or-later
+Priority: optional
+
+Package: bash-locale-gl
+Version: 5.3-r0
+Provides: bash-locale, gl-translation
+Recommends: virtual-locale-gl
+Section: base/shell
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 3c8ff27cf49e0ca8a1bcdd5545b92604
+SHA256sum: 3d454bcb5b9305755fbb34e2f4854f8cc051711d230478c0d06bedb5bb16cec2
+Size: 19556
+Filename: bash-locale-gl_5.3-r0_aarch64.ipk
+Source: bash_5.3.bb
+Description: An sh-compatible command language interpreter - gl translations
+OE: bash
+HomePage: http://tiswww.case.edu/php/chet/bash/bashtop.html
+License: GPL-3.0-or-later
+Priority: optional
+
+Package: bash-locale-hr
+Version: 5.3-r0
+Provides: bash-locale, hr-translation
+Recommends: virtual-locale-hr
+Section: base/shell
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 58b6f750230503e6df2b2d2b0c7acd5f
+SHA256sum: 26b3d48c6f334b55ba6b8584fbe42a2fc0347e56cb31c7027f974bd78737dd25
+Size: 62266
+Filename: bash-locale-hr_5.3-r0_aarch64.ipk
+Source: bash_5.3.bb
+Description: An sh-compatible command language interpreter - hr translations
+OE: bash
+HomePage: http://tiswww.case.edu/php/chet/bash/bashtop.html
+License: GPL-3.0-or-later
+Priority: optional
+
+Package: bash-locale-hu
+Version: 5.3-r0
+Provides: bash-locale, hu-translation
+Recommends: virtual-locale-hu
+Section: base/shell
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 6a302e596023898c808ba7fcc6226387
+SHA256sum: 8f0dfa8c295a5ac9aa16c442d824e064260df683120b87f9ce355704086b0c72
+Size: 40636
+Filename: bash-locale-hu_5.3-r0_aarch64.ipk
+Source: bash_5.3.bb
+Description: An sh-compatible command language interpreter - hu translations
+OE: bash
+HomePage: http://tiswww.case.edu/php/chet/bash/bashtop.html
+License: GPL-3.0-or-later
+Priority: optional
+
+Package: bash-locale-id
+Version: 5.3-r0
+Provides: bash-locale, id-translation
+Recommends: virtual-locale-id
+Section: base/shell
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 8aca10673c811735e733a7c65c6e3283
+SHA256sum: df9659265d922a8762e487df78669485b9e5bdd95c10ed4a9d8fa4c31a8f94fc
+Size: 29640
+Filename: bash-locale-id_5.3-r0_aarch64.ipk
+Source: bash_5.3.bb
+Description: An sh-compatible command language interpreter - id translations
+OE: bash
+HomePage: http://tiswww.case.edu/php/chet/bash/bashtop.html
+License: GPL-3.0-or-later
+Priority: optional
+
+Package: bash-locale-it
+Version: 5.3-r0
+Provides: bash-locale, it-translation
+Recommends: virtual-locale-it
+Section: base/shell
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: aecdd9b229df51ea825d5f63de8c75ee
+SHA256sum: 70c72aa765f5efae770c4a1aced2bf9b028851ec4ab4a8c820b800622a1d7581
+Size: 60986
+Filename: bash-locale-it_5.3-r0_aarch64.ipk
+Source: bash_5.3.bb
+Description: An sh-compatible command language interpreter - it translations
+OE: bash
+HomePage: http://tiswww.case.edu/php/chet/bash/bashtop.html
+License: GPL-3.0-or-later
+Priority: optional
+
+Package: bash-locale-ja
+Version: 5.3-r0
+Provides: bash-locale, ja-translation
+Recommends: virtual-locale-ja
+Section: base/shell
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 2c4052b1c7d9a97356d5d52f2db99f09
+SHA256sum: b2be21f2579b5114789a154b0bfd48f637e6230c60e1639bc607c27282e1db3b
+Size: 32586
+Filename: bash-locale-ja_5.3-r0_aarch64.ipk
+Source: bash_5.3.bb
+Description: An sh-compatible command language interpreter - ja translations
+OE: bash
+HomePage: http://tiswww.case.edu/php/chet/bash/bashtop.html
+License: GPL-3.0-or-later
+Priority: optional
+
+Package: bash-locale-ka
+Version: 5.3-r0
+Provides: bash-locale, ka-translation
+Recommends: virtual-locale-ka
+Section: base/shell
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 1fe6735230f0c4679d344852edc51492
+SHA256sum: a64a84a18fbfd9231c0249d771c78b6b3fa1e7ee1410d2ff2d1c5e7153127fb0
+Size: 16882
+Filename: bash-locale-ka_5.3-r0_aarch64.ipk
+Source: bash_5.3.bb
+Description: An sh-compatible command language interpreter - ka translations
+OE: bash
+HomePage: http://tiswww.case.edu/php/chet/bash/bashtop.html
+License: GPL-3.0-or-later
+Priority: optional
+
+Package: bash-locale-ko
+Version: 5.3-r0
+Provides: bash-locale, ko-translation
+Recommends: virtual-locale-ko
+Section: base/shell
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 716438f91be53bd8ba8a80cce49236e0
+SHA256sum: 613516247c143a5d7efff2683e24344e1e5571d9ebc54d45bc6ff743ad39d2ae
+Size: 62408
+Filename: bash-locale-ko_5.3-r0_aarch64.ipk
+Source: bash_5.3.bb
+Description: An sh-compatible command language interpreter - ko translations
+OE: bash
+HomePage: http://tiswww.case.edu/php/chet/bash/bashtop.html
+License: GPL-3.0-or-later
+Priority: optional
+
+Package: bash-locale-lt
+Version: 5.3-r0
+Provides: bash-locale, lt-translation
+Recommends: virtual-locale-lt
+Section: base/shell
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: dc9165520b58594c71709a865c652096
+SHA256sum: 401e06beab4ed116a1931a792b58b29ceb57ddc53d92aaa6b511776ceef483dc
+Size: 12020
+Filename: bash-locale-lt_5.3-r0_aarch64.ipk
+Source: bash_5.3.bb
+Description: An sh-compatible command language interpreter - lt translations
+OE: bash
+HomePage: http://tiswww.case.edu/php/chet/bash/bashtop.html
+License: GPL-3.0-or-later
+Priority: optional
+
+Package: bash-locale-nb
+Version: 5.3-r0
+Provides: bash-locale, nb-translation
+Recommends: virtual-locale-nb
+Section: base/shell
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 8c0c12024e64e8884fc59ea65efe41e2
+SHA256sum: e06531c07f82db3031a15fe5ed1c437467bf73e7d7a06482cab69f3e814dceae
+Size: 42338
+Filename: bash-locale-nb_5.3-r0_aarch64.ipk
+Source: bash_5.3.bb
+Description: An sh-compatible command language interpreter - nb translations
+OE: bash
+HomePage: http://tiswww.case.edu/php/chet/bash/bashtop.html
+License: GPL-3.0-or-later
+Priority: optional
+
+Package: bash-locale-nl
+Version: 5.3-r0
+Provides: bash-locale, nl-translation
+Recommends: virtual-locale-nl
+Section: base/shell
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: fb1cdc10811a2c50d3048e30c2285a38
+SHA256sum: 2b0b3fecd5582d2e07e8fcd51f1ec7a28e8c8c228a5e82d44b6e6eef6fc9dd7d
+Size: 61162
+Filename: bash-locale-nl_5.3-r0_aarch64.ipk
+Source: bash_5.3.bb
+Description: An sh-compatible command language interpreter - nl translations
+OE: bash
+HomePage: http://tiswww.case.edu/php/chet/bash/bashtop.html
+License: GPL-3.0-or-later
+Priority: optional
+
+Package: bash-locale-pl
+Version: 5.3-r0
+Provides: bash-locale, pl-translation
+Recommends: virtual-locale-pl
+Section: base/shell
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 9200157443c5a0b571deaae440a4a4c0
+SHA256sum: 5ccf0db875f75996292a09422ed2465aa002574c7f3397eb9bd14761c940951e
+Size: 62400
+Filename: bash-locale-pl_5.3-r0_aarch64.ipk
+Source: bash_5.3.bb
+Description: An sh-compatible command language interpreter - pl translations
+OE: bash
+HomePage: http://tiswww.case.edu/php/chet/bash/bashtop.html
+License: GPL-3.0-or-later
+Priority: optional
+
+Package: bash-locale-pt-br
+Version: 5.3-r0
+Provides: bash-locale, pt-br-translation
+Recommends: virtual-locale-pt-br
+Section: base/shell
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 3d95a227aae2d4091cbc70549901e81e
+SHA256sum: 61946c78c1c54ddaf9bdf8478fd9693c61c9f5400683feb58af7e6125a6a1fac
+Size: 60760
+Filename: bash-locale-pt-br_5.3-r0_aarch64.ipk
+Source: bash_5.3.bb
+Description: An sh-compatible command language interpreter - pt_BR translations
+OE: bash
+HomePage: http://tiswww.case.edu/php/chet/bash/bashtop.html
+License: GPL-3.0-or-later
+Priority: optional
+
+Package: bash-locale-pt
+Version: 5.3-r0
+Provides: bash-locale, pt-translation
+Recommends: virtual-locale-pt
+Section: base/shell
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: cf6c1a547d79258c5f92f1e3912f9b97
+SHA256sum: 20354b89c3ef092a549c81129979a35c1ea556da1f5476f98a7cdf2e35e154e8
+Size: 60234
+Filename: bash-locale-pt_5.3-r0_aarch64.ipk
+Source: bash_5.3.bb
+Description: An sh-compatible command language interpreter - pt translations
+OE: bash
+HomePage: http://tiswww.case.edu/php/chet/bash/bashtop.html
+License: GPL-3.0-or-later
+Priority: optional
+
+Package: bash-locale-ro
+Version: 5.3-r0
+Provides: bash-locale, ro-translation
+Recommends: virtual-locale-ro
+Section: base/shell
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 9d3451cd92b9bad540ba33c9fed388bb
+SHA256sum: 2a66e67d924c66a7ea85dc0672a59770cf53896b7a8ef6ebe4412ca6a1a65b26
+Size: 63262
+Filename: bash-locale-ro_5.3-r0_aarch64.ipk
+Source: bash_5.3.bb
+Description: An sh-compatible command language interpreter - ro translations
+OE: bash
+HomePage: http://tiswww.case.edu/php/chet/bash/bashtop.html
+License: GPL-3.0-or-later
+Priority: optional
+
+Package: bash-locale-ru
+Version: 5.3-r0
+Provides: bash-locale, ru-translation
+Recommends: virtual-locale-ru
+Section: base/shell
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 7fc495bb61fdfba92c8d70c096d37d97
+SHA256sum: f4c9cb90e4b9dacd520e18d3c73c7c20c814ba8b50e5f31444954abfd4279ca0
+Size: 34346
+Filename: bash-locale-ru_5.3-r0_aarch64.ipk
+Source: bash_5.3.bb
+Description: An sh-compatible command language interpreter - ru translations
+OE: bash
+HomePage: http://tiswww.case.edu/php/chet/bash/bashtop.html
+License: GPL-3.0-or-later
+Priority: optional
+
+Package: bash-locale-sk
+Version: 5.3-r0
+Provides: bash-locale, sk-translation
+Recommends: virtual-locale-sk
+Section: base/shell
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 702bd672ac54f259e33da448cfbba6ec
+SHA256sum: 06b4423fbd518e0e112faaa4f4aa500e7485a9f38b51d9d8f60aacfcc49ee1d7
+Size: 27284
+Filename: bash-locale-sk_5.3-r0_aarch64.ipk
+Source: bash_5.3.bb
+Description: An sh-compatible command language interpreter - sk translations
+OE: bash
+HomePage: http://tiswww.case.edu/php/chet/bash/bashtop.html
+License: GPL-3.0-or-later
+Priority: optional
+
+Package: bash-locale-sl
+Version: 5.3-r0
+Provides: bash-locale, sl-translation
+Recommends: virtual-locale-sl
+Section: base/shell
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: c9d005f28b6be2275dbce1b038bd9f1b
+SHA256sum: 0eb2d703fccb5761ead1d42323846a4841b6501e9c7a1b3dde764750acaf1eab
+Size: 26304
+Filename: bash-locale-sl_5.3-r0_aarch64.ipk
+Source: bash_5.3.bb
+Description: An sh-compatible command language interpreter - sl translations
+OE: bash
+HomePage: http://tiswww.case.edu/php/chet/bash/bashtop.html
+License: GPL-3.0-or-later
+Priority: optional
+
+Package: bash-locale-sq
+Version: 5.3-r0
+Provides: bash-locale, sq-translation
+Recommends: virtual-locale-sq
+Section: base/shell
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 95a5a6333d76ce7bf197b67cc95de6e5
+SHA256sum: 1129fd4150538d901507e043a165cb969a84aaa2b82bb9bcb32197d389b04547
+Size: 1400
+Filename: bash-locale-sq_5.3-r0_aarch64.ipk
+Source: bash_5.3.bb
+Description: An sh-compatible command language interpreter - sq translations
+OE: bash
+HomePage: http://tiswww.case.edu/php/chet/bash/bashtop.html
+License: GPL-3.0-or-later
+Priority: optional
+
+Package: bash-locale-sr
+Version: 5.3-r0
+Provides: bash-locale, sr-translation
+Recommends: virtual-locale-sr
+Section: base/shell
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 2a59502fb16463208e01ea105825a341
+SHA256sum: f7e2c403980037457b5f8402c5c0993fa9bd4aadc649b76b07016239308e3826
+Size: 68600
+Filename: bash-locale-sr_5.3-r0_aarch64.ipk
+Source: bash_5.3.bb
+Description: An sh-compatible command language interpreter - sr translations
+OE: bash
+HomePage: http://tiswww.case.edu/php/chet/bash/bashtop.html
+License: GPL-3.0-or-later
+Priority: optional
+
+Package: bash-locale-sv
+Version: 5.3-r0
+Provides: bash-locale, sv-translation
+Recommends: virtual-locale-sv
+Section: base/shell
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 5d575698d6d7887e73693ef71d917954
+SHA256sum: 09d275c62a95e81ebfe183b544f83d122a900e1f6c929d6d99f40c3c8b48f1c2
+Size: 60318
+Filename: bash-locale-sv_5.3-r0_aarch64.ipk
+Source: bash_5.3.bb
+Description: An sh-compatible command language interpreter - sv translations
+OE: bash
+HomePage: http://tiswww.case.edu/php/chet/bash/bashtop.html
+License: GPL-3.0-or-later
+Priority: optional
+
+Package: bash-locale-tr
+Version: 5.3-r0
+Provides: bash-locale, tr-translation
+Recommends: virtual-locale-tr
+Section: base/shell
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: b6a08a0608482f20a8be5ae3a6ef6a79
+SHA256sum: d01f0b52f842f6c947b4195672daac629bf5d99fe97aea83d39c9c59906c8c69
+Size: 34920
+Filename: bash-locale-tr_5.3-r0_aarch64.ipk
+Source: bash_5.3.bb
+Description: An sh-compatible command language interpreter - tr translations
+OE: bash
+HomePage: http://tiswww.case.edu/php/chet/bash/bashtop.html
+License: GPL-3.0-or-later
+Priority: optional
+
+Package: bash-locale-uk
+Version: 5.3-r0
+Provides: bash-locale, uk-translation
+Recommends: virtual-locale-uk
+Section: base/shell
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: ba2cb1ec250ef06f7b38af97d77b1388
+SHA256sum: 1cfcf012ff6ce89b1eb9f81f2897a631cfb6abae716bf7c294b18d5b435f25c5
+Size: 69090
+Filename: bash-locale-uk_5.3-r0_aarch64.ipk
+Source: bash_5.3.bb
+Description: An sh-compatible command language interpreter - uk translations
+OE: bash
+HomePage: http://tiswww.case.edu/php/chet/bash/bashtop.html
+License: GPL-3.0-or-later
+Priority: optional
+
+Package: bash-locale-vi
+Version: 5.3-r0
+Provides: bash-locale, vi-translation
+Recommends: virtual-locale-vi
+Section: base/shell
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: fb276e604c5319078b83d879894b7988
+SHA256sum: d06bf22c8945a961b652c49c4d4827df6375d224e7bd2020aea1f4fbcc0ebd41
+Size: 36920
+Filename: bash-locale-vi_5.3-r0_aarch64.ipk
+Source: bash_5.3.bb
+Description: An sh-compatible command language interpreter - vi translations
+OE: bash
+HomePage: http://tiswww.case.edu/php/chet/bash/bashtop.html
+License: GPL-3.0-or-later
+Priority: optional
+
+Package: bash-locale-zh-cn
+Version: 5.3-r0
+Provides: bash-locale, zh-cn-translation
+Recommends: virtual-locale-zh-cn
+Section: base/shell
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: e13fe18f3c56948b0fe76a4c37cdc3f0
+SHA256sum: 0ed8205f7fa15683b434afd1a7a1b83e6f6adecc13a84a47bc3e4a7adad10e1e
+Size: 60772
+Filename: bash-locale-zh-cn_5.3-r0_aarch64.ipk
+Source: bash_5.3.bb
+Description: An sh-compatible command language interpreter - zh_CN translations
+OE: bash
+HomePage: http://tiswww.case.edu/php/chet/bash/bashtop.html
+License: GPL-3.0-or-later
+Priority: optional
+
+Package: bash-locale-zh-tw
+Version: 5.3-r0
+Provides: bash-locale, zh-tw-translation
+Recommends: virtual-locale-zh-tw
+Section: base/shell
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 8be5f3fe68cb60e5b4d1f89d9ad08f89
+SHA256sum: 3c343c1c1d0dde216984bfbca53103c759d14bbcbb111df7bbcad5f2e951789f
+Size: 44166
+Filename: bash-locale-zh-tw_5.3-r0_aarch64.ipk
+Source: bash_5.3.bb
+Description: An sh-compatible command language interpreter - zh_TW translations
+OE: bash
+HomePage: http://tiswww.case.edu/php/chet/bash/bashtop.html
+License: GPL-3.0-or-later
+Priority: optional
+
+Package: bash
+Version: 5.3-r0
+Depends: base-files, libc6 (>= 2.44+git0+a19add984c), libtinfo5 (>= 6.6), update-alternatives-opkg
+Section: base/shell
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 67d1d13a99114375e85a70cdb6774076
+SHA256sum: 59bf46eaff9c85abb4dfa3a60fe35865c38e74530ae89c182183e0cda6e2bed6
+Size: 780180
+Filename: bash_5.3-r0_aarch64.ipk
+Source: bash_5.3.bb
+Description: An sh-compatible command language interpreter
+OE: bash
+HomePage: http://tiswww.case.edu/php/chet/bash/bashtop.html
+License: GPL-3.0-or-later
+Priority: optional
+
+Package: bitratecalc-dbg
+Version: git14+d0fa3220+d0fa3224e7-r0
+Recommends: glibc-dbg, libgcc-dbg, libstdc++-dbg
+Section: devel
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 4d805a988157cf620a0c6bfb8b964ea0
+SHA256sum: 09822cc3eaea29e8b1dde8a0e3aa899ab5f9a16d510da462b1491f316421ca3a
+Size: 134004
+Filename: bitratecalc-dbg_git14+d0fa3220+d0fa3224e7-r0_aarch64.ipk
+Source: bitratecalc.bb
+Description: bitratecalc version git-r0 - Debugging files
+OE: bitratecalc
+License: CC-BY-NC-ND-4.0
+Priority: optional
+
+Package: bitratecalc-dev
+Version: git14+d0fa3220+d0fa3224e7-r0
+Recommends: bitratecalc (= git14+d0fa3220+d0fa3224e7-r0), enigma2-dev, glibc-dev, libgcc-dev, libstdc++-dev, python3-dev
+Section: devel
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 5c1973668a716a1abd7b18d76aa54511
+SHA256sum: b23ce94bfca6e7b7ae8661f7ef816b3e6b51fae46b8db6ad2eac412fa9f23a98
+Size: 686
+Filename: bitratecalc-dev_git14+d0fa3220+d0fa3224e7-r0_aarch64.ipk
+Source: bitratecalc.bb
+Description: bitratecalc version git-r0 - Development files
+OE: bitratecalc
+License: CC-BY-NC-ND-4.0
+Priority: optional
+
+Package: bitratecalc
+Version: git14+d0fa3220+d0fa3224e7-r0
+Depends: libc6 (>= 2.44+git0+a19add984c), libgcc1 (>= 16.2.0), libstdc++6 (>= 16.2.0)
+Section: base
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 163cae0172c6885f1f8d15c58a24e613
+SHA256sum: 57a4a2aa896555330bcfd2be0a22c995d1bf0a35aedac299f254d1c39fa57a1b
+Size: 9856
+Filename: bitratecalc_git14+d0fa3220+d0fa3224e7-r0_aarch64.ipk
+Source: bitratecalc.bb
+Description: bitratecalc version git-r0
+OE: bitratecalc
+License: CC-BY-NC-ND-4.0
+Priority: optional
+
+Package: blackholebase-dbg
+Version: 14.0-r0
+Section: devel
+Architecture: aarch64
+Maintainer: RAED
+MD5Sum: 72a8e53dfc8a8d79a0a77aecc3ccdbfb
+SHA256sum: 852fcc2fb61bb58e83efdf73160132ff5353ce1a9ddd12c9388cde41fd406fa7
+Size: 554
+Filename: blackholebase-dbg_14.0-r0_aarch64.ipk
+Source: blackholebase.bb
+Description: blackholebase version 14.0-r0 - Debugging files
+OE: blackholebase
+License: GPL-2.0-or-later
+Priority: required
+
+Package: blackholebase-dev
+Version: 14.0-r0
+Recommends: bash-dev, blackholebase (= 14.0-r0)
+Section: devel
+Architecture: aarch64
+Maintainer: RAED
+MD5Sum: 5e51812139fe9929c1426b1481e17f62
+SHA256sum: 932ea15af0393549bf69011fc88175dfbb716ac9330c923cf0578aff64a194e4
+Size: 598
+Filename: blackholebase-dev_14.0-r0_aarch64.ipk
+Source: blackholebase.bb
+Description: blackholebase version 14.0-r0 - Development files
+OE: blackholebase
+License: GPL-2.0-or-later
+Priority: required
+
+Package: blackholebase
+Version: 14.0-r0
+Depends: bash
+Section: base
+Architecture: aarch64
+Maintainer: RAED
+MD5Sum: 6792a34afcd2c17f14b09ffa110729a5
+SHA256sum: 3abf5a48821902f18d78206b17613802217169dcc209e94b86b552bbf232ad1a
+Size: 13888
+Filename: blackholebase_14.0-r0_aarch64.ipk
+Source: blackholebase.bb
+Description: blackholebase version 14.0-r0
+OE: blackholebase
+License: GPL-2.0-or-later
+Priority: required
+
+Package: blackholecmd-dbg
+Version: 1.0-r0
+Recommends: glibc-dbg, libgcc-dbg, libstdc++-dbg
+Section: devel
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 21daa90d2816e6848c9d325ba7fa4cbf
+SHA256sum: 061d9c335bc2779cff13db6005c94f2f4e0e52e4a5fb735c79788182dd3609d1
+Size: 65154
+Filename: blackholecmd-dbg_1.0-r0_aarch64.ipk
+Source: blackholecmd.bb
+Description: blackholecmd version 1.0-r0 - Debugging files
+OE: blackholecmd
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: blackholecmd-dev
+Version: 1.0-r0
+Recommends: blackholecmd (= 1.0-r0), glibc-dev, libgcc-dev, libstdc++-dev
+Section: devel
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: b9742bdd7e64bbaf12d26210f7d9b280
+SHA256sum: 555be6eec613aac54826eb95fb6d3837995f885e28edacd3d6536ff2863b0661
+Size: 646
+Filename: blackholecmd-dev_1.0-r0_aarch64.ipk
+Source: blackholecmd.bb
+Description: blackholecmd version 1.0-r0 - Development files
+OE: blackholecmd
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: blackholecmd
+Version: 1.0-r0
+Depends: libc6 (>= 2.44+git0+a19add984c), libgcc1 (>= 16.2.0), libstdc++6 (>= 16.2.0)
+Section: base
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 40b12f2beac103e9b2d78ad8d3d7e46d
+SHA256sum: 7b20f2737775d74a0120d71333ec28251d33ac1a831b4dc67edcd442141800c2
+Size: 8548
+Filename: blackholecmd_1.0-r0_aarch64.ipk
+Source: blackholecmd.bb
+Description: blackholecmd version 1.0-r0
+OE: blackholecmd
+License: LicenseRef-Proprietary
+Priority: optional
+
+Package: bluez5-dbg
+Version: 5.88-r0
+Recommends: dbus-lib-dbg, glib-2.0-dbg, glibc-dbg, libical-dbg, libudev-dbg, readline-dbg
+Section: devel
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: e91c2429f3d379a129cd3ecf666c173e
+SHA256sum: 2b1db143bfaf9675449203dc9d498ab8395719c4ea91682217631a2d21fb5c0d
+Size: 9483498
+Filename: bluez5-dbg_5.88-r0_aarch64.ipk
+Source: bluez5_5.88.bb
+Description: Linux Bluetooth Stack Userland V5 - Debugging files
+OE: bluez5
+HomePage: http://www.bluez.org
+License: GPL-2.0-or-later AND LGPL-2.1-or-later
+Priority: optional
+
+Package: bluez5-dev
+Version: 5.88-r0
+Depends: bluez5
+Recommends: bluez5 (= 5.88-r0), dbus-dev, dbus-lib-dev, glib-2.0-dev, glibc-dev, initscripts-dev, libical-dev, libudev-dev, python3-core-dev, python3-dbus-dev, python3-pygobject-dev, readline-dev, udev-dev, update-rc.d-dev
+Section: devel
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: d9ab664f476e1533131b55abe5841041
+SHA256sum: a1ab5100591eb50f27d7dd9953ee22069866ff04592d9a30edef82083f9e7882
+Size: 32558
+Filename: bluez5-dev_5.88-r0_aarch64.ipk
+Source: bluez5_5.88.bb
+Description: Linux Bluetooth Stack Userland V5 - Development files
+OE: bluez5
+HomePage: http://www.bluez.org
+License: GPL-2.0-or-later AND LGPL-2.1-or-later
+Priority: optional
+
+Package: bluez5-noinst-tools
+Version: 5.88-r0
+Depends: libc6 (>= 2.44+git0+a19add984c), libdbus-1-3 (>= 1.16.6), libglib-2.0-0 (>= 2.90.2), libreadline8 (>= 8.3), libudev1 (>= 3.3.2)
+Section: libs
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 3ac0b218234f461f9b0be4e7cbf87c53
+SHA256sum: 1963b77e6f10ea52f1d191e80073e43f6d4387c6b9fbfd6c0bd4568e3ff583b5
+Size: 542290
+Filename: bluez5-noinst-tools_5.88-r0_aarch64.ipk
+Source: bluez5_5.88.bb
+Description: Linux Bluetooth Stack Userland V5
+OE: bluez5
+HomePage: http://www.bluez.org
+License: GPL-2.0-or-later AND LGPL-2.1-or-later
+Priority: optional
+
+Package: bluez5-obex
+Version: 5.88-r0
+Depends: libc6 (>= 2.44+git0+a19add984c), libdbus-1-3 (>= 1.16.6), libglib-2.0-0 (>= 2.90.2), libical (>= 4.0.9)
+Section: libs
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 7de571157e7a10cbd7c5373b54c58d78
+SHA256sum: df4e347e6de57cbab34425debf029f7bacb8e9663908d8f5bf2060d2c5d7021a
+Size: 253798
+Filename: bluez5-obex_5.88-r0_aarch64.ipk
+Source: bluez5_5.88.bb
+Description: Linux Bluetooth Stack Userland V5
+OE: bluez5
+HomePage: http://www.bluez.org
+License: GPL-2.0-or-later AND LGPL-2.1-or-later
+Priority: optional
+
+Package: bluez5-testtools
+Version: 5.88-r0
+Depends: python3-core, python3-dbus, python3-pygobject
+Section: libs
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 32253a7e7b534b2d3ba011bce47e486a
+SHA256sum: fd056129e347e611de458fc86dd08193bc85bfe56437a0f6546b2b6ae233b4bb
+Size: 36708
+Filename: bluez5-testtools_5.88-r0_aarch64.ipk
+Source: bluez5_5.88.bb
+Description: Linux Bluetooth Stack Userland V5
+OE: bluez5
+HomePage: http://www.bluez.org
+License: GPL-2.0-or-later AND LGPL-2.1-or-later
+Priority: optional
+
+Package: bluez5
+Version: 5.88-r0
+Depends: libc6 (>= 2.44+git0+a19add984c), libdbus-1-3 (>= 1.16.6), libglib-2.0-0 (>= 2.90.2), libreadline8 (>= 8.3), libudev1 (>= 3.3.2)
+Provides: bluez-hcidump
+Recommends: update-rc.d
+Section: libs
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: eb0d26e4ecd25801ae885a1457155acc
+SHA256sum: 9c60933b449688104ac246e53b9a86ab18e45ae825e35ee77b21b5eb8c7bd450
+Size: 1695972
+Filename: bluez5_5.88-r0_aarch64.ipk
+Source: bluez5_5.88.bb
+Description: Linux Bluetooth Stack Userland V5
+OE: bluez5
+HomePage: http://www.bluez.org
+License: GPL-2.0-or-later AND LGPL-2.1-or-later
+Priority: optional
+
+Package: bsdcpio
+Version: 3.8.11-r0
+Depends: libarchive (>= 3.8.11), libc6 (>= 2.44+git0+a19add984c), update-alternatives-opkg
+Section: devel
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: f352763d966a3852d3e5512510dc7228
+SHA256sum: bf2f820f34295ed11246de30075603d7cdfc4274bf84820f627173191e4dbfee
+Size: 17914
+Filename: bsdcpio_3.8.11-r0_aarch64.ipk
+Source: libarchive_3.8.11.bb
+Description: Support for reading various archive formats
+OE: libarchive
+HomePage: http://www.libarchive.org/
+License: BSD-2-Clause
+Priority: optional
+
+Package: bsdtar
+Version: 3.8.11-r0
+Depends: libarchive (>= 3.8.11), libc6 (>= 2.44+git0+a19add984c), update-alternatives-opkg
+Section: devel
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 9e70dcf20f1358cc587045c1b8d93389
+SHA256sum: e84ee0b74315afc72799a67a06e301ea6043f9b79da41b79f569138396086f4a
+Size: 33860
+Filename: bsdtar_3.8.11-r0_aarch64.ipk
+Source: libarchive_3.8.11.bb
+Description: Support for reading various archive formats
+OE: libarchive
+HomePage: http://www.libarchive.org/
+License: BSD-2-Clause
+Priority: optional
+
+Package: busybox-dbg
+Version: 1.38.0-r0.7
+Recommends: glibc-dbg, libxcrypt-dbg
+Section: devel
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 02f61535decbe84608b6a18a81391c93
+SHA256sum: affafa1b87457400a3da0d43f320ec28ec68a194e952ff31752af32356708a24
+Size: 3624286
+Filename: busybox-dbg_1.38.0-r0.7_aarch64.ipk
+Source: busybox_1.38.0.bb
+Description: Tiny versions of many common UNIX utilities in a single small executable - Debugging files
+OE: busybox
+HomePage: https://www.busybox.net
+License: GPL-2.0-only AND bzip2-1.0.6
+Priority: optional
+
+Package: busybox-dev
+Version: 1.38.0-r0.7
+Recommends: busybox (= 1.38.0-r0.7), glibc-dev, initscripts-dev, libxcrypt-dev, mtd-utils-dev, odhcp6c-dev, update-alternatives-opkg-dev, update-rc.d-dev
+Section: devel
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 13b699b124125bd5614bcb1cb1ecca51
+SHA256sum: 0124b2445df7ce3ade90e5fbbc7e6cba9d7a792c79c3086017ece5a672bd5d23
+Size: 984
+Filename: busybox-dev_1.38.0-r0.7_aarch64.ipk
+Source: busybox_1.38.0.bb
+Description: Tiny versions of many common UNIX utilities in a single small executable - Development files
+OE: busybox
+HomePage: https://www.busybox.net
+License: GPL-2.0-only AND bzip2-1.0.6
+Priority: optional
+
+Package: busybox-hwclock
+Version: 1.38.0-r0.7
+Recommends: update-rc.d
+Section: base
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 5024e85476304b203149bcc9aaf8cbad
+SHA256sum: 6f648f4e39931ac3e2e89cc19dbf22e1ca62958a41d8cbc0cf52226512c084f9
+Size: 2230
+Filename: busybox-hwclock_1.38.0-r0.7_aarch64.ipk
+Source: busybox_1.38.0.bb
+Description: Tiny versions of many common UNIX utilities in a single small executable
+OE: busybox
+HomePage: https://www.busybox.net
+License: GPL-2.0-only AND bzip2-1.0.6
+Priority: optional
+
+Package: busybox-inetd
+Version: 1.38.0-r0.7
+Depends: busybox
+Provides: virtual-inetd
+Conflicts: xinetd
+Recommends: update-rc.d
+Section: base
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: b61ebce2ce99627540640d9dbc822901
+SHA256sum: 434cf9b5022b84e2ee57ee57b3a7033963584219cb516b35b41f32894f656c27
+Size: 1874
+Filename: busybox-inetd_1.38.0-r0.7_aarch64.ipk
+Source: busybox_1.38.0.bb
+Description: Tiny versions of many common UNIX utilities in a single small executable
+OE: busybox
+HomePage: https://www.busybox.net
+License: GPL-2.0-only AND bzip2-1.0.6
+Priority: optional
+
+Package: busybox-mdev
+Version: 1.38.0-r0.7
+Recommends: update-rc.d
+Section: base
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 87eabe33d4c79d73ed85420bbef73a10
+SHA256sum: 95337ba6a870cc11df2cfae7d5b4433f809ca6c9fea14b7c6e49dca5291dd367
+Size: 2710
+Filename: busybox-mdev_1.38.0-r0.7_aarch64.ipk
+Source: busybox_1.38.0.bb
+Description: Tiny versions of many common UNIX utilities in a single small executable
+OE: busybox
+HomePage: https://www.busybox.net
+License: GPL-2.0-only AND bzip2-1.0.6
+Priority: optional
+
+Package: busybox-syslog
+Version: 1.38.0-r0.7
+Depends: busybox, update-alternatives-opkg
+Conflicts: rsyslog, sysklogd, syslog-ng
+Recommends: update-rc.d
+Section: base
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: e42151cab13906252912647864bcff59
+SHA256sum: fdc7cd4684c577bdab55405111515902d05d175297f12663f041594d7cb7aae0
+Size: 2714
+Filename: busybox-syslog_1.38.0-r0.7_aarch64.ipk
+Source: busybox_1.38.0.bb
+Description: Tiny versions of many common UNIX utilities in a single small executable
+OE: busybox
+HomePage: https://www.busybox.net
+License: GPL-2.0-only AND bzip2-1.0.6
+Priority: optional
+
+Package: busybox-telnetd
+Version: 1.38.0-r0.7
+Depends: busybox
+Provides: virtual-telnetd
+Recommends: update-rc.d
+Section: base
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: cb45ac4f229eaf4f60a481f93fb9c814
+SHA256sum: 6c8464777adfc3f840ed68c41263c5b97ef62763053b2560c161a4d2a504146f
+Size: 1536
+Filename: busybox-telnetd_1.38.0-r0.7_aarch64.ipk
+Source: busybox_1.38.0.bb
+Description: Tiny versions of many common UNIX utilities in a single small executable
+OE: busybox
+HomePage: https://www.busybox.net
+License: GPL-2.0-only AND bzip2-1.0.6
+Priority: optional
+
+Package: busybox-udhcpc
+Version: 1.38.0-r0.7
+Section: base
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: b563dc4e4d875ed80a79c07ba58f1d40
+SHA256sum: f1196d1b161ee11a7df453005bec3daac9cb641b87e3ce343a3cf5c3625f4833
+Size: 4188
+Filename: busybox-udhcpc_1.38.0-r0.7_aarch64.ipk
+Source: busybox_1.38.0.bb
+Description: Tiny versions of many common UNIX utilities in a single small executable
+OE: busybox
+HomePage: https://www.busybox.net
+License: GPL-2.0-only AND bzip2-1.0.6
+Priority: optional
+
+Package: busybox
+Version: 1.38.0-r0.7
+Depends: libc6 (>= 2.44+git0+a19add984c), libcrypt2 (>= 4.5.2), odhcp6c, update-alternatives-opkg
+Recommends: busybox-inetd, busybox-telnetd, busybox-udhcpc
+Section: base
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 27a0fbaf77a934d39503eb269e7d77bb
+SHA256sum: e03cc254d69accd5f4eb18d6b216b3fd2d0ab1abdfa905d9f136db3b40b9f614
+Size: 636386
+Filename: busybox_1.38.0-r0.7_aarch64.ipk
+Source: busybox_1.38.0.bb
+Description: Tiny versions of many common UNIX utilities in a single small executable
+OE: busybox
+HomePage: https://www.busybox.net
+License: GPL-2.0-only AND bzip2-1.0.6
+Priority: optional
+
+Package: bzip2-dbg
+Version: 1.0.8-r0
+Recommends: glibc-dbg, libbz2-dbg
+Section: devel
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: b4abe4729b07aa97deb62767e9d8fb33
+SHA256sum: 970f7f47b0fed69df6387dffed23fcd5b2a14fb7aa017ec11c2f6672512e29b0
+Size: 186980
+Filename: bzip2-dbg_1.0.8-r0_aarch64.ipk
+Source: bzip2_1.0.8.bb
+Description: Very high-quality data compression program - Debugging files
+OE: bzip2
+HomePage: https://sourceware.org/bzip2/
+License: bzip2-1.0.6
+Priority: optional
+
+Package: bzip2-dev
+Version: 1.0.8-r0
+Depends: libbz2
+Recommends: bzip2 (= 1.0.8-r0), glibc-dev, libbz2-dev, update-alternatives-opkg-dev
+Section: devel
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 60f951bff6924905b773f2758afd0adb
+SHA256sum: ef14c709773c825dd762cca2f5fafc28122bde5eac97fb8e46c16b44c4b33c38
+Size: 2824
+Filename: bzip2-dev_1.0.8-r0_aarch64.ipk
+Source: bzip2_1.0.8.bb
+Description: Very high-quality data compression program - Development files
+OE: bzip2
+HomePage: https://sourceware.org/bzip2/
+License: bzip2-1.0.6
+Priority: optional
+
+Package: bzip2-doc
+Version: 1.0.8-r0
+Section: doc
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 60f1f5c8f51100f1bb2632f0dd46980b
+SHA256sum: d92664045478d219fe584050517971364a9d5a7bb8120dcfd2b1d1514f20e309
+Size: 10218
+Filename: bzip2-doc_1.0.8-r0_aarch64.ipk
+Source: bzip2_1.0.8.bb
+Description: Very high-quality data compression program - Documentation files
+OE: bzip2
+HomePage: https://sourceware.org/bzip2/
+License: bzip2-1.0.6
+Priority: optional
+
+Package: bzip2
+Version: 1.0.8-r0
+Depends: libbz2-1 (>= 1.0.8), libc6 (>= 2.44+git0+a19add984c), update-alternatives-opkg
+Section: console/utils
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: fef89504d679853cba5136cb9f39ec13
+SHA256sum: 5cf99af43cc5b608342a3d5cf1cf5bbfb31c89f309d4c95063ceae398384e649
+Size: 25130
+Filename: bzip2_1.0.8-r0_aarch64.ipk
+Source: bzip2_1.0.8.bb
+Description: Very high-quality data compression program
+OE: bzip2
+HomePage: https://sourceware.org/bzip2/
+License: bzip2-1.0.6
+Priority: optional
+
+Package: cdparanoia-dbg
+Version: 10.2-r0
+Recommends: glibc-dbg
+Section: devel
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 8d23debc1e3eb03b3c043d592a5b84e3
+SHA256sum: 6500480bd742037a633b681909803b5778470d00e9b2881645abab869f133eb1
+Size: 335838
+Filename: cdparanoia-dbg_10.2-r0_aarch64.ipk
+Source: cdparanoia_10.2.bb
+Description: cdparanoia library - Debugging files
+OE: cdparanoia
+HomePage: https://www.xiph.org/
+License: LGPL-2.1-only
+Priority: optional
+
+Package: cdparanoia-dev
+Version: 10.2-r0
+Depends: cdparanoia
+Recommends: cdparanoia (= 10.2-r0), glibc-dev
+Section: devel
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: b3ea7de330599a9c79da36dfcc7f3ac8
+SHA256sum: a493b1ae70829e5d7761cc5dbdde2e1f96dd53599c00ab0dc5c8166e9c6cb2e0
+Size: 4282
+Filename: cdparanoia-dev_10.2-r0_aarch64.ipk
+Source: cdparanoia_10.2.bb
+Description: cdparanoia library - Development files
+OE: cdparanoia
+HomePage: https://www.xiph.org/
+License: LGPL-2.1-only
+Priority: optional
+
+Package: cdparanoia-doc
+Version: 10.2-r0
+Section: doc
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 5b6913feb00bca7745b6cb3eddc7cf40
+SHA256sum: 23af65fe2e427d86207bad1cd68a79d4a971346610c7123a42cdcf3659600b10
+Size: 5208
+Filename: cdparanoia-doc_10.2-r0_aarch64.ipk
+Source: cdparanoia_10.2.bb
+Description: cdparanoia library - Documentation files
+OE: cdparanoia
+HomePage: https://www.xiph.org/
+License: LGPL-2.1-only
+Priority: optional
+
+Package: cdparanoia-staticdev
+Version: 10.2-r0
+Depends: cdparanoia-dev (= 10.2-r0)
+Section: devel
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: a980edb1a8837eafe21cdd2c6839b22f
+SHA256sum: 0186274ff4ee64a18e5c59f54ccc5e5525df75d13bcfc70f2feed7114e51e941
+Size: 314136
+Filename: cdparanoia-staticdev_10.2-r0_aarch64.ipk
+Source: cdparanoia_10.2.bb
+Description: cdparanoia library - Development files (Static Libraries)
+OE: cdparanoia
+HomePage: https://www.xiph.org/
+License: LGPL-2.1-only
+Priority: optional
+
+Package: cdparanoia
+Version: 10.2-r0
+Depends: libc6 (>= 2.44+git0+a19add984c)
+Section: multimedia
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 62cb37b15e1db6e27144983d3a8ce7b2
+SHA256sum: dee25be15bb2077b38d1c0a04ed3bfe87d16b07015a7aa4fc594023bec02293f
+Size: 109920
+Filename: cdparanoia_10.2-r0_aarch64.ipk
+Source: cdparanoia_10.2.bb
+Description: cdparanoia library
+OE: cdparanoia
+HomePage: https://www.xiph.org/
+License: LGPL-2.1-only
+Priority: optional
+
+Package: cdrkit-dbg
+Version: 1.1.11-r0
+Recommends: file-dbg, glibc-dbg, libbz2-dbg, libcap-dbg, zlib-dbg
+Section: devel
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 81aeaafed5e8be26c9c3114c8ae55876
+SHA256sum: 52dee9843f0fbc022ac858d4fcfb76938cbd091d0b1902fc69e4389136ab8ccc
+Size: 2913300
+Filename: cdrkit-dbg_1.1.11-r0_aarch64.ipk
+Source: cdrkit_1.1.11.bb
+Description: CD/DVD command line tools - Debugging files
+OE: cdrkit
+HomePage: http://cdrkit.org/
+License: GPL-2.0-only
+Priority: optional
+
+Package: cdrkit-dev
+Version: 1.1.11-r0
+Recommends: bzip2-dev, cdrkit (= 1.1.11-r0), file-dev, glibc-dev, libbz2-dev, libcap-dev, perl-dev, zlib-dev
+Section: devel
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 9f900077ddf1fe6e0726f5262f44b043
+SHA256sum: a127c20df5710b10342dc4b8977788e46d59a889234ede41661119cecbf4fc22
+Size: 672
+Filename: cdrkit-dev_1.1.11-r0_aarch64.ipk
+Source: cdrkit_1.1.11.bb
+Description: CD/DVD command line tools - Development files
+OE: cdrkit
+HomePage: http://cdrkit.org/
+License: GPL-2.0-only
+Priority: optional
+
+Package: cdrkit-doc
+Version: 1.1.11-r0
+Section: doc
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 2cb7b0eaf29362ed6ce180894db476f7
+SHA256sum: a38f8a1e5bbe4425035084cf1c837a2c9c1d93f47e248c723bd9759e3c892910
+Size: 74478
+Filename: cdrkit-doc_1.1.11-r0_aarch64.ipk
+Source: cdrkit_1.1.11.bb
+Description: CD/DVD command line tools - Documentation files
+OE: cdrkit
+HomePage: http://cdrkit.org/
+License: GPL-2.0-only
+Priority: optional
+
+Package: cdtextinfo-dbg
+Version: 0.1-r1
+Recommends: glibc-dbg, libcddb-dbg, libcdio-dbg
+Section: devel
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: a26cc5fd6b9f19ee7dc02ef633d5ec89
+SHA256sum: 3ded89308c673fcb7b7fe7cb44a52545da2bea39294f4b216dc85899e7eb0fe7
+Size: 21554
+Filename: cdtextinfo-dbg_0.1-r1_aarch64.ipk
+Source: cdtextinfo_0.1.bb
+Description: Query CD-Text or information from CDDB - Debugging files
+OE: cdtextinfo
+License: GPL-3.0-or-later
+Priority: optional
+
+Package: cdtextinfo-dev
+Version: 0.1-r1
+Recommends: cdtextinfo (= 0.1-r1), glibc-dev, libcddb-dev, libcdio-dev
+Section: devel
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: f4fd9bac205634064799cb734c2fc163
+SHA256sum: a9b97fe7b03e53f5ec3e0c7054aada2785978f958782356d7d13823fd0150489
+Size: 646
+Filename: cdtextinfo-dev_0.1-r1_aarch64.ipk
+Source: cdtextinfo_0.1.bb
+Description: Query CD-Text or information from CDDB - Development files
+OE: cdtextinfo
+License: GPL-3.0-or-later
+Priority: optional
+
+Package: cdtextinfo
+Version: 0.1-r1
+Depends: libc6 (>= 2.44+git0+a19add984c), libcddb (>= 1.3.2), libcdio21 (>= 2.4.0)
+Section: console
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: e16c4062e5169bb5481c09904dd8664e
+SHA256sum: f211cd3f3d317540c1e8e49e53de14ea12bab5c4f90e62e9abc136350ac00b4b
+Size: 8004
+Filename: cdtextinfo_0.1-r1_aarch64.ipk
+Source: cdtextinfo_0.1.bb
+Description: Query CD-Text or information from CDDB
+OE: cdtextinfo
+License: GPL-3.0-or-later
+Priority: optional
+
+Package: chrony-dbg
+Version: 4.9-r0
+Recommends: glibc-dbg, libedit-dbg
+Section: devel
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: be703c059cc9cb5d26fa0f94fc612444
+SHA256sum: 27f8d0c218fe69f26227b88dabe23a98d86e97fc0193708938cf5fccb5f75c7f
+Size: 917968
+Filename: chrony-dbg_4.9-r0_aarch64.ipk
+Source: chrony_4.9.bb
+Description: Versatile implementation of the Network Time Protocol - Debugging files
+OE: chrony
+HomePage: https://chrony.tuxfamily.org/
+License: GPL-2.0-only
+Priority: optional
+
+Package: chrony-dev
+Version: 4.9-r0
+Recommends: chrony (= 4.9-r0), glibc-dev, initd-functions-dev, initscripts-dev, libedit-dev, pps-tools-dev, update-rc.d-dev
+Section: devel
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: f27bfe9ec2ab12615b42fa82762a8c60
+SHA256sum: 1ec29b23e5fce060ca8bf525cfa0f275ba51dcb737936197a3484869d9070172
+Size: 1322
+Filename: chrony-dev_4.9-r0_aarch64.ipk
+Source: chrony_4.9.bb
+Description: Versatile implementation of the Network Time Protocol - Development files
+OE: chrony
+HomePage: https://chrony.tuxfamily.org/
+License: GPL-2.0-only
+Priority: optional
+
+Package: chrony
+Version: 4.9-r0
+Depends: initd-functions, libc6 (>= 2.44+git0+a19add984c)
+Conflicts: ntimed, ntp
+Recommends: update-rc.d
+Section: net
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 95fd8154505cd45b1fa1107d44e926ea
+SHA256sum: 12c48d207cd18aa5af0f3451dd72a6ae9f58198d793e0fadc29fb7349ca4eb50
+Size: 185770
+Filename: chrony_4.9-r0_aarch64.ipk
+Source: chrony_4.9.bb
+Description: Versatile implementation of the Network Time Protocol
+OE: chrony
+HomePage: https://chrony.tuxfamily.org/
+License: GPL-2.0-only
+Priority: optional
+
+Package: chronyc
+Version: 4.9-r0
+Depends: libc6 (>= 2.44+git0+a19add984c), libedit0 (>= 20260512-3.1)
+Section: net
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: a1afeea13e23d6c37da5ff653b5f9078
+SHA256sum: 50d6bb662db86363df575a32c4fc87cd4a9000a9372b62634e83c7d778f4332e
+Size: 66552
+Filename: chronyc_4.9-r0_aarch64.ipk
+Source: chrony_4.9.bb
+Description: Versatile implementation of the Network Time Protocol
+OE: chrony
+HomePage: https://chrony.tuxfamily.org/
+License: GPL-2.0-only
+Priority: optional
+
+Package: cifs-utils-dbg
+Version: 7.9-r0
+Recommends: glibc-dbg, libtalloc-dbg
+Section: devel
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 23e6651a04864322c814ec732a70b2c8
+SHA256sum: 41e54dbd14f8c0ccda6db543b6d84ed54faf5c7ffc9f6bc04b0ddb8a07cf9358
+Size: 99940
+Filename: cifs-utils-dbg_7.9-r0_aarch64.ipk
+Source: cifs-utils_7.9.bb
+Description: cifs-utils version 7.9-r0 - Debugging files
+OE: cifs-utils
+HomePage: http://wiki.samba.org/index.php/LinuxCIFS_utils
+License: GPL-3.0-only AND LGPL-3.0-only
+Priority: optional
+
+Package: cifs-utils-dev
+Version: 7.9-r0
+Recommends: cifs-utils (= 7.9-r0), glibc-dev, libtalloc-dev, python3-core-dev
+Section: devel
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: f367e4cd43c5f79b6cfdf21de28da506
+SHA256sum: c7946755c82c08bf826e1da546607d3784733f49e295677c79c88214173f8675
+Size: 2998
+Filename: cifs-utils-dev_7.9-r0_aarch64.ipk
+Source: cifs-utils_7.9.bb
+Description: cifs-utils version 7.9-r0 - Development files
+OE: cifs-utils
+HomePage: http://wiki.samba.org/index.php/LinuxCIFS_utils
+License: GPL-3.0-only AND LGPL-3.0-only
+Priority: optional
+
+Package: cifs-utils-scripts
+Version: 7.9-r0
+Depends: python3-core
+Section: otherosfs
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 71b1564b050daafca14ea226ea362e63
+SHA256sum: 953ff79cf8044920344a697ceb9e9e62cc5564c49ebf6aaee3c86fbb8eef0f60
+Size: 11432
+Filename: cifs-utils-scripts_7.9-r0_aarch64.ipk
+Source: cifs-utils_7.9.bb
+Description: cifs-utils version 7.9-r0
+OE: cifs-utils
+HomePage: http://wiki.samba.org/index.php/LinuxCIFS_utils
+License: GPL-3.0-only AND LGPL-3.0-only
+Priority: optional
+
+Package: cifs-utils
+Version: 7.9-r0
+Depends: libc6 (>= 2.44+git0+a19add984c), libtalloc2 (>= 2.5.0)
+Recommends: kernel-module-cifs
+Section: otherosfs
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 215bce2a11f4d5040f8fbfaaff62dbc9
+SHA256sum: 9cdaed202c95396fb668774466bdcc743b8af022a7611ad0bd8c9fa4c1fa06aa
+Size: 25102
+Filename: cifs-utils_7.9-r0_aarch64.ipk
+Source: cifs-utils_7.9.bb
+Description: cifs-utils version 7.9-r0
+OE: cifs-utils
+HomePage: http://wiki.samba.org/index.php/LinuxCIFS_utils
+License: GPL-3.0-only AND LGPL-3.0-only
+Priority: optional
+
+Package: coreutils-dbg
+Version: 9.12-r0
+Recommends: glibc-dbg, gmp-dbg, libacl-dbg, libattr-dbg, libcap-dbg
+Section: devel
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: b7d99aa86e37caa6d8382b198a4e53ef
+SHA256sum: 9b2516f4da34df88e21c1f38b2354db1d2babf0b3c9b3b54fc86adf2635e22ab
+Size: 10550172
+Filename: coreutils-dbg_9.12-r0_aarch64.ipk
+Source: coreutils_9.12.bb
+Description: The basic file, shell and text manipulation utilities - Debugging files
+OE: coreutils
+HomePage: http://www.gnu.org/software/coreutils/
+License: GPL-3.0-or-later
+Priority: optional
+
+Package: coreutils-dev
+Version: 9.12-r0
+Recommends: acl-dev, attr-dev, bash-dev, coreutils (= 9.12-r0), findutils-dev, gawk-dev, gmp-dev, libcap-dev, shadow-dev
+Section: devel
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 5c875f179fc827fa6a263631151b7eec
+SHA256sum: ed844ad1ac4814d231547021b8055c22adda227e859a5a7ef2c5b5f0322c2d8a
+Size: 764
+Filename: coreutils-dev_9.12-r0_aarch64.ipk
+Source: coreutils_9.12.bb
+Description: The basic file, shell and text manipulation utilities - Development files
+OE: coreutils
+HomePage: http://www.gnu.org/software/coreutils/
+License: GPL-3.0-or-later
+Priority: optional
+
+Package: coreutils-doc
+Version: 9.12-r0
+Depends: update-alternatives-opkg
+Section: doc
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 06bdc443a41e98cda71695f2821d6ba4
+SHA256sum: fbdad69054a1d17ea8ef4466977297730ac8e5f3d39d52c009cca5338239cd94
+Size: 60650
+Filename: coreutils-doc_9.12-r0_aarch64.ipk
+Source: coreutils_9.12.bb
+Description: The basic file, shell and text manipulation utilities - Documentation files
+OE: coreutils
+HomePage: http://www.gnu.org/software/coreutils/
+License: GPL-3.0-or-later
+Priority: optional
+
+Package: coreutils-locale
+Version: 9.12-r0
+Section: base
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: a7430d76bbedfa782f8261376b498b3f
+SHA256sum: 026e51220a698e110dc5fa6c8f037926263d795a63322e68901a03f7c43fdc8f
+Size: 2428652
+Filename: coreutils-locale_9.12-r0_aarch64.ipk
+Source: coreutils_9.12.bb
+Description: The basic file, shell and text manipulation utilities
+OE: coreutils
+HomePage: http://www.gnu.org/software/coreutils/
+License: GPL-3.0-or-later
+Priority: optional
+
+Package: coreutils-realpath
+Version: 9.12-r0
+Depends: libc6 (>= 2.44+git0+a19add984c), update-alternatives-opkg
+Section: base
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 3f74ceea9b93921e38a4d9453a3cd422
+SHA256sum: 7a98c98732b5bc5f8a4f9101973d6f979d9cbcadf6d07751e12fe355e78a6f74
+Size: 49798
+Filename: coreutils-realpath_9.12-r0_aarch64.ipk
+Source: coreutils_9.12.bb
+Description: The basic file, shell and text manipulation utilities
+OE: coreutils
+HomePage: http://www.gnu.org/software/coreutils/
+License: GPL-3.0-or-later
+Priority: optional
+
+Package: coreutils-stdbuf
+Version: 9.12-r0
+Depends: libc6 (>= 2.44+git0+a19add984c), update-alternatives-opkg
+Section: base
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 8a24524b03b37a92e5000b933b0b1b2f
+SHA256sum: 7e54162e2cf56a472b5b8538920d35109ddd142dd362b44c4d61fd586a99f61e
+Size: 43732
+Filename: coreutils-stdbuf_9.12-r0_aarch64.ipk
+Source: coreutils_9.12.bb
+Description: The basic file, shell and text manipulation utilities
+OE: coreutils
+HomePage: http://www.gnu.org/software/coreutils/
+License: GPL-3.0-or-later
+Priority: optional
+
+Package: coreutils-truefalse
+Version: 9.12-r0
+Depends: libc6 (>= 2.44+git0+a19add984c), update-alternatives-opkg
+Section: base
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 39d0ff7e1e6d1af520cfe8ab88acff1e
+SHA256sum: 8f856a81cecbe653064a11cf6f5d16020caa532420d1ce2ec019fe1bee1b9431
+Size: 34128
+Filename: coreutils-truefalse_9.12-r0_aarch64.ipk
+Source: coreutils_9.12.bb
+Description: The basic file, shell and text manipulation utilities
+OE: coreutils
+HomePage: http://www.gnu.org/software/coreutils/
+License: GPL-3.0-or-later
+Priority: optional
+
+Package: coreutils
+Version: 9.12-r0
+Depends: coreutils-stdbuf, libacl1 (>= 2.4.0), libattr1 (>= 2.6.0), libc6 (>= 2.44+git0+a19add984c), libcap (>= 2.78), libgmp10 (>= 6.3.0), update-alternatives-opkg
+Recommends: coreutils-realpath, coreutils-stdbuf, coreutils-truefalse
+Section: base
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 75ee98104f2ea4a9a1a7cb6215425f89
+SHA256sum: 739ec974a933300d929690f3ba9134ec7b13943ded897a177af0e40117466a6c
+Size: 1928122
+Filename: coreutils_9.12-r0_aarch64.ipk
+Source: coreutils_9.12.bb
+Description: The basic file, shell and text manipulation utilities
+OE: coreutils
+HomePage: http://www.gnu.org/software/coreutils/
+License: GPL-3.0-or-later
+Priority: optional
+
+Package: cronie-dbg
+Version: 1.7.2-r0
+Recommends: glibc-dbg, libpam-dbg
+Section: devel
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 89d8e9b00b5a96edb866e9f7e9c3477c
+SHA256sum: ff1daceee3ce09324e94ff274766cba69a4ac766e96e8c33557cc51785697188
+Size: 201144
+Filename: cronie-dbg_1.7.2-r0_aarch64.ipk
+Source: cronie_1.7.2.bb
+Description: Cron daemon for executing programs at set times - Debugging files
+OE: cronie
+HomePage: https://github.com/cronie-crond/cronie/
+License: BSD-2-Clause AND BSD-3-Clause AND GPL-2.0-or-later AND ISC
+Priority: optional
+
+Package: cronie-dev
+Version: 1.7.2-r0
+Recommends: base-files-dev, base-passwd-dev, cronie (= 1.7.2-r0), glibc-dev, initd-functions-dev, initscripts-dev, libpam-dev, libpam-runtime-dev, pam-plugin-access-dev, pam-plugin-loginuid-dev, shadow-dev, shadow-sysroot-dev, update-rc.d-dev
+Section: devel
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 640c6837ddc65d7e73e4e8e9b4895544
+SHA256sum: ab7a97b87c880f7c6526baa9fd0f07b0170e5222aa2bfeb83212a473e38b0f7e
+Size: 892
+Filename: cronie-dev_1.7.2-r0_aarch64.ipk
+Source: cronie_1.7.2.bb
+Description: Cron daemon for executing programs at set times - Development files
+OE: cronie
+HomePage: https://github.com/cronie-crond/cronie/
+License: BSD-2-Clause AND BSD-3-Clause AND GPL-2.0-or-later AND ISC
+Priority: optional
+
+Package: cronie-doc
+Version: 1.7.2-r0
+Section: doc
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: a221c38a2071bdb49fa473b5e8ab7826
+SHA256sum: c1e4fc9f187d98b46cccab201dca36af721d76557474617918ac037669df62a8
+Size: 12720
+Filename: cronie-doc_1.7.2-r0_aarch64.ipk
+Source: cronie_1.7.2.bb
+Description: Cron daemon for executing programs at set times - Documentation files
+OE: cronie
+HomePage: https://github.com/cronie-crond/cronie/
+License: BSD-2-Clause AND BSD-3-Clause AND GPL-2.0-or-later AND ISC
+Priority: optional
+
+Package: cronie
+Version: 1.7.2-r0
+Depends: base-files, base-passwd, initd-functions, libc6 (>= 2.44+git0+a19add984c), libpam (>= 1.7.4), libpam-runtime, pam-plugin-access, pam-plugin-loginuid, shadow
+Recommends: update-rc.d
+Section: utils
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: b98fdf750d96a852c02ebaee91dc8f3d
+SHA256sum: e3626ff0547b10a20500c8b383652d131f4f4a251b675e12a26f87030a1a8350
+Size: 59864
+Filename: cronie_1.7.2-r0_aarch64.ipk
+Source: cronie_1.7.2.bb
+Description: Cron daemon for executing programs at set times
+OE: cronie
+HomePage: https://github.com/cronie-crond/cronie/
+License: BSD-2-Clause AND BSD-3-Clause AND GPL-2.0-or-later AND ISC
+Priority: optional
+
+Package: cryptodev-linux-dbg
+Version: 1.14+git0+08644db02d-r0
+Section: devel
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: eb16e6a4b7bb5d57a5d22e4ba692f865
+SHA256sum: e66ebbd5e2f9fe2ea3885aa721df5147515898462b5be8211f11947b136d3650
+Size: 820
+Filename: cryptodev-linux-dbg_1.14+git0+08644db02d-r0_aarch64.ipk
+Source: cryptodev-linux_1.14.bb
+Description: A /dev/crypto device driver header file - Debugging files
+OE: cryptodev-linux
+HomePage: http://cryptodev-linux.org/
+License: GPL-2.0-only
+Priority: optional
+
+Package: cryptodev-linux-dev
+Version: 1.14+git0+08644db02d-r0
+Recommends: cryptodev-linux (= 1.14+git0+08644db02d-r0)
+Section: devel
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 500abf49efef1ba23ed1eccf62e17be0
+SHA256sum: afe6b8d0cc501e11fe69b0328aabd99d926efb2bd01273cdabe58c0031c212bb
+Size: 4374
+Filename: cryptodev-linux-dev_1.14+git0+08644db02d-r0_aarch64.ipk
+Source: cryptodev-linux_1.14.bb
+Description: A /dev/crypto device driver header file - Development files
+OE: cryptodev-linux
+HomePage: http://cryptodev-linux.org/
+License: GPL-2.0-only
+Priority: optional
+
+Package: cryptodev-linux
+Version: 1.14+git0+08644db02d-r0
+Section: base
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: e0b21feec58fd93ecd1bcb98cf7cd7b1
+SHA256sum: bb561c0cf7b814689c9b51f05b80391e3a53be15e9486c43a7780c2dcc182932
+Size: 758
+Filename: cryptodev-linux_1.14+git0+08644db02d-r0_aarch64.ipk
+Source: cryptodev-linux_1.14.bb
+Description: A /dev/crypto device driver header file
+OE: cryptodev-linux
+HomePage: http://cryptodev-linux.org/
+License: GPL-2.0-only
+Priority: optional
+
+Package: curl-dbg
+Version: 8.24.0-r0
+Recommends: glibc-dbg, libcrypto-dbg, libcurl-dbg, libidn2-dbg, libssl-dbg, openssl-dbg, zlib-dbg
+Section: devel
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 87151b04b4e28c3a730c4813ecf1c4e2
+SHA256sum: fdd9661ec2f6192cde061c675c8f8531140bfd77ed7591cbd0aa13d5f2d7d4d5
+Size: 3345702
+Filename: curl-dbg_8.24.0-r0_aarch64.ipk
+Source: curl_8.24.0.bb
+Description: Command line tool and library for client-side URL transfers - Debugging files
+OE: curl
+HomePage: https://curl.se/
+License: curl
+Priority: optional
+
+Package: curl-dev
+Version: 8.24.0-r0
+Depends: libcurl, libidn2-dev, openssl-dev, zlib-dev
+Recommends: curl (= 8.24.0-r0), glibc-dev, libcrypto-dev, libcurl-dev, libidn2-dev, libssl-dev, openssl-dev, zlib-dev
+Section: devel
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 8a222892c0d508a31a21eb66e0b1044e
+SHA256sum: 9ae2abfa9a3f93be8f821f081c0bb1086579f118e038af700688226d21f2666f
+Size: 63208
+Filename: curl-dev_8.24.0-r0_aarch64.ipk
+Source: curl_8.24.0.bb
+Description: Command line tool and library for client-side URL transfers - Development files
+OE: curl
+HomePage: https://curl.se/
+License: curl
+Priority: optional
+
+Package: curl-doc
+Version: 8.24.0-r0
+Section: doc
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: c6a7c6b234a4e03f05cfc568638a19c3
+SHA256sum: 3d4f68056e18856ce35bc76cec6508275679715af0384671660834e613f71574
+Size: 376510
+Filename: curl-doc_8.24.0-r0_aarch64.ipk
+Source: curl_8.24.0.bb
+Description: Command line tool and library for client-side URL transfers - Documentation files
+OE: curl
+HomePage: https://curl.se/
+License: curl
+Priority: optional
+
+Package: curl
+Version: 8.24.0-r0
+Depends: libc6 (>= 2.44+git0+a19add984c), libcurl4 (>= 8.24.0)
+Section: console/network
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 2ba39d8de6d8f2d2361b653e436479e9
+SHA256sum: 70410ec91faca42f37dd8e4746ede3757b23d890e6cfa1054462822d54d9c3d7
+Size: 99946
+Filename: curl_8.24.0-r0_aarch64.ipk
+Source: curl_8.24.0.bb
+Description: Command line tool and library for client-side URL transfers
+OE: curl
+HomePage: https://curl.se/
+License: curl
+Priority: optional
+
+Package: dav1d-dbg
+Version: 1.5.5-r0
+Recommends: glibc-dbg
+Section: devel
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 77437c3b329645aa9cbff95e4b62e75d
+SHA256sum: bf1e38095b4141e9e720764655bb2af3f27ea4b8f624be5304a5e519af2af50f
+Size: 1603524
+Filename: dav1d-dbg_1.5.5-r0_aarch64.ipk
+Source: dav1d_1.5.5.bb
+Description: dav1d AV1 decoder - Debugging files
+OE: dav1d
+HomePage: https://code.videolan.org/videolan/dav1d
+License: BSD-2-Clause
+Priority: optional
+
+Package: dav1d-dev
+Version: 1.5.5-r0
+Depends: dav1d
+Recommends: dav1d (= 1.5.5-r0), glibc-dev
+Section: devel
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: e790c7ff9fcd1cc388d593014e0f97f9
+SHA256sum: 0eb7f151d060ec3a87e9916653ba81131ed633c8106d527de227dddbdbf8ed64
+Size: 12352
+Filename: dav1d-dev_1.5.5-r0_aarch64.ipk
+Source: dav1d_1.5.5.bb
+Description: dav1d AV1 decoder - Development files
+OE: dav1d
+HomePage: https://code.videolan.org/videolan/dav1d
+License: BSD-2-Clause
+Priority: optional
+
+Package: dav1d
+Version: 1.5.5-r0
+Depends: libc6 (>= 2.44+git0+a19add984c)
+Section: multimedia
+Architecture: aarch64
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+MD5Sum: 4564afb86cccf578aef243e4d1c7cbb2
+SHA256sum: 18c954f7b10041d9ec12a1f088c807a828a61ca9639e4ab047bd92d88cf8d939
+Size: 577592
+Filename: dav1d_1.5.5-r0_aarch64.ipk
+Source: dav1d_1.5.5.bb
+Description: dav1d AV1 decoder
+OE: dav1d
+HomePage: https://code.videolan.org/videolan/dav1d
+License: BSD-2-Clause
+Priority: optional
+
